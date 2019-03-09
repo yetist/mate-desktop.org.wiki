@@ -384,33 +384,31 @@ desktop.org/2012/07/30/mate-1-4-released/").
 
   * ~~mate-screensaver: add GDM support for user switch~~ stefano-k
 
-  * ~~Add an option to marco to enable fast alt-tabbing when compositing is enabled~~ ([#4](https://github.com/mate-desktop/mate-window-manager/issues/4 "https://github.com/mate-desktop/mate-window-manager/issues/4"))  Amanas
+  * ~~Add an option to marco to enable fast alt-tabbing when compositing is enabled~~ ([#4](https://github.com/mate-desktop/mate-window-manager/issues/4))  Amanas
 
   * ~~mate-icon-theme-faenza~~ Rowen_Stipe
 
-  * ~~[Translations sync with transifex](/roadmap:1.4:translations "roadmap:1.4:translations") stefano-k, Amanas~~
+  * ~~[Translations sync with transifex](./roadmap-1.4-translations) stefano-k, Amanas~~
 
 ### Release 1.2
 
-Released on April 16, 2012. Announcement [here](http://mate-
-desktop.org/2012/04/16/mate-1-2-released/ "http://mate-
-desktop.org/2012/04/16/mate-1-2-released/").
+Released on April 16, 2012. Announcement [here](http://mate-desktop.org/2012/04/16/mate-1-2-released/").
 
   * ~~Fix all about windows with new MATE website~~ Amanas
 
-  * ~~Fix some remaining applications in[Mate-Extra](https://github.com/mate-desktop/Mate-Extra "https://github.com/mate-desktop/Mate-Extra")~~
+  * ~~Fix some remaining applications in[Mate-Extra](https://github.com/mate-desktop/Mate-Extra)~~
 
-    * ~~mate-menu-editor[78](https://github.com/perberos/Mate-Desktop-Environment/issues/78 "https://github.com/perberos/Mate-Desktop-Environment/issues/78")~~ stefano-k
+    * ~~mate-menu-editor[78](https://github.com/perberos/Mate-Desktop-Environment/issues/78)~~ stefano-k
 
     * ~~python-caja~~ stefano-k
 
   * ~~Port other missing applications~~
 
-    * ~~caja-gksu[76](https://github.com/perberos/Mate-Desktop-Environment/issues/76 "https://github.com/perberos/Mate-Desktop-Environment/issues/76")~~ stefano-k
+    * ~~caja-gksu[76](https://github.com/perberos/Mate-Desktop-Environment/issues/76)~~ stefano-k
 
     * ~~caja-image-converter~~ stefano-k
 
-  * ~~Integration with freedesktop ([#44353](https://bugs.freedesktop.org/show_bug.cgi?id=44353 "https://bugs.freedesktop.org/show_bug.cgi?id=44353"), [commit](http://cgit.freedesktop.org/xdg/desktop-file-utils/commit/?id=2792eed31f4be15f135948d131b08920aa225e63 "http://cgit.freedesktop.org/xdg/desktop-file-utils/commit/?id=2792eed31f4be15f135948d131b08920aa225e63"))~~ nmarques
+  * ~~Integration with freedesktop ([#44353](https://bugs.freedesktop.org/show_bug.cgi?id=44353), [commit](http://cgit.freedesktop.org/xdg/desktop-file-utils/commit/?id=2792eed31f4be15f135948d131b08920aa225e63))~~ nmarques
 
   * ~~Improve Caja stability~~
 
