@@ -8,8 +8,7 @@ the already powerful MATE Desktop experience.
 There are simple and well commented code, makefiles and tips to use as
 springboard for new MATE applications.
 
-Source code is available here: [mate-university](https://github.com/mate-
-desktop/mate-university "https://github.com/mate-desktop/mate-university").
+Source code is available here: [mate-university](https://github.com/mate-desktop/mate-university).
 
 This page contains the related documentation.
 
