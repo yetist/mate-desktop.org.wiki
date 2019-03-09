@@ -10,5 +10,5 @@ Done Mostly  Cooking |  Getting [Perberos](./users-perberos) to like Mate Faenza
 Music | |  
 File Photo| ![](http://planet.mate-desktop.org/images/rowen_stipe.png)|  
 
-Contact: [Joseph "Rowen Stipe" Krieger](rowen.stipe@gmail.com)
+Contact: [Joseph "Rowen Stipe" Krieger](mailto:rowen.stipe@gmail.com)
 
