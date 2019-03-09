@@ -17,7 +17,7 @@ quick access to the actions that make your _work-flow_ work for you. **Caja**
 
   * Can customize the appearance of your files and folders and add emblems for reference.
 
-  * Open special locations on your computer. 
+  * Open special locations on your computer.
 
   * Writes data to virtually any media USB, CD or DVD
 
@@ -37,4 +37,4 @@ example plug in a USB stick or insert a CD/DVD.
 
 * * *
 
-[Docs](/docs "docs")
+[Docs](./docs)

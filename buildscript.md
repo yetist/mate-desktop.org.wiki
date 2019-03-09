@@ -38,7 +38,7 @@ you may need to run.
 ```bash
     #cat build-script.sh
     #!/bin/bash -e
-    # Copyright © 2011 Sam Tygier <[[email protected]](./cdn-cgi/l/email-protection)>
+    # Copyright © 2011 Sam Tygier <email protected>
     #
     # This program is free software; you can redistribute it and/or modify it
     # under the terms of the GNU Lesser General Public License as published by the

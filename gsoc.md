@@ -5,9 +5,9 @@ stipends to write code for various open source projects.
 
 <http://www.google-melange.com/>
 
-  * [2013](/gsoc:2013 "gsoc:2013")
+  * [2013](./gsoc-2013)
 
-  * [2014](/gsoc:2014 "gsoc:2014")
+  * [2014](./gsoc-2014)
 
-  * [2015](/gsoc:2015 "gsoc:2015")
+  * [2015](./gsoc-2015)
 

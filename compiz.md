@@ -91,9 +91,8 @@ Now be sure to configure with simple-ccsm before you enable the compiz window
 manager.
 
 Run compiz fusion icon and in the notification earea you should have a new
-icon in which you can select compiz as the window manager. See the [compiz-
-fusion-icon](http://wiki.compiz.org/CompizFusionIcon
-"http://wiki.compiz.org/CompizFusionIcon") documentation for more info.
+icon in which you can select compiz as the window manager. See the
+[compiz-fusion-icon](http://wiki.compiz.org/CompizFusionIcon) documentation for more info.
 
 ### Compiz 0.9
 
@@ -116,14 +115,13 @@ Now emerge compiz with:
 We need to create a script to start compiz. Place this file in
 `/usr/local/bin` or another directory that is in your `$PATH`.
 
-[startcompiz](/_export/code/compiz?codeblock=9 "Download Snippet")
+startcompiz code:
 
-    
-    
-    
+```bash
     #!/bin/sh
     compiz --replace &
     gtk-window-decorator --replace
+```
 
 Before starting compiz please make sure you configure compiz first. In the
 default configuration gtk-window-decorator fails to start.

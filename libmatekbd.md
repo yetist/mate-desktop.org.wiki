@@ -8,11 +8,9 @@
 
 ## Building
 
-[build-libmatekbd.sh](/_export/code/libmatekbd?codeblock=0 "Download Snippet")
+`build-libmatekbd.sh`
 
-    
-    
-    
+```bash
     #!/bin/sh
     # Define version
     release="1.1"
@@ -30,4 +28,5 @@
     make
     # Install
     sudo make install
+```
 

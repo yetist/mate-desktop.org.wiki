@@ -13,13 +13,10 @@ as wallpaper.
 Dconf editor is the replacement of mateconf editor. It looks and behaves much
 the same as mateconf editor. Below are 2 images for comparison.
 
-mateconf-editor (old)| dconf-editor (new)  
----|---  
-[![](/_media/mateconf-editor_backround.png?w=500)](/_detail/mateconf-
-editor_backround.png?id=docs%3Agsettings "mateconf-editor_backround.png")|
-[![](/_media/dconf-editor_background.png?w=500)](/_detail/dconf-
-editor_background.png?id=docs%3Agsettings "dconf-editor_background.png")  
-  
+mateconf-editor (old)| dconf-editor (new)
+---|---
+![](./images/mateconf-editor_backround.png)| ![](./images/dconf-editor_background.png)
+
 ### Retrieving data from GSettings/dconf
 
 Before we give examples we need to explain that mate and other applications
@@ -84,9 +81,7 @@ the ones installed by mate.
 
 You can also list both the keys and their values by running `gsettings list-
 recursively <schema>`. Do notice that only 3 types of values are shown below
-but it can hold [many types](https://developer.gnome.org/glib/stable/glib-
-GVariant.html#GVariant "https://developer.gnome.org/glib/stable/glib-
-GVariant.html#GVariant"). It shows
+but it can hold [many types](https://developer.gnome.org/glib/stable/glib-GVariant.html#GVariant). It shows
 
 Value type| examples  
 ---|---  

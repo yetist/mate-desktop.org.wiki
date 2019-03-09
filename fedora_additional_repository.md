@@ -1,19 +1,14 @@
 # Fedora MATE additional repository
 
 This repository is maintained by Wolfgang Ulbrich, fedora MATE maintainer,
-[raveit65@fedoraproject.org](/cdn-cgi/l/email-
-protection#d5f3f6ade2e7eef3f6ade3e4eef3f6ade2e3eef3f6ade3e0eef3f6ade3eceef3f6ade2e1eef3f6ade6e3eef3f6ade6e0eef3f6ade1e5eef3f6ade3e3eef3f6ade3e0eef3f6ade3e1eef3f6ade3b3eef3f6ade2e7eef3f6ade3e4eef3f6ade2e5eef3f6ade2e7eef3f6ade3b3eef3f6ade3b4eef3f6ade3e0eef3f6ade3e6eef3f6ade2e1eef3f6ade7b0eef3f6ade3b3eef3f6ade2e7eef3f6ade3e2ee
-"raveit65@fedoraproject.org").
+[raveit65@fedoraproject.org](mailto:raveit65@fedoraproject.org).
 
 ## Fedora 21
 
 Additional Mate repo which includes community packages and packages which
 aren't available in fedora repos.
 
-A full package list you will find here [http://forums.mate-
-desktop.org/viewtopic.php?f=8&t=2957](http://forums.mate-
-desktop.org/viewtopic.php?f=8&t=2957 "http://forums.mate-
-desktop.org/viewtopic.php?f=8&t=2957")
+A full package list you will find here http://forums.mate-desktop.org/viewtopic.php?f=8&t=2957
 
     
     
@@ -31,10 +26,7 @@ which installs all packages except mate-mplayer (rpmfusion needed)
 Additional Mate repo which includes community packages and packages which
 aren't available in fedora repos.
 
-A full package list you will find here. [http://forums.mate-
-desktop.org/viewtopic.php?f=8&t=2883](http://forums.mate-
-desktop.org/viewtopic.php?f=8&t=2883 "http://forums.mate-
-desktop.org/viewtopic.php?f=8&t=2883")
+A full package list you will find here. http://forums.mate-desktop.org/viewtopic.php?f=8&t=2883
 
     
     

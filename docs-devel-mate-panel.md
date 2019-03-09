@@ -18,11 +18,8 @@ activate them with **mate-panel-test-applets** tool.
 
 ## Python applets
 
-The old [mateapplet](https://github.com/mate-desktop/python-mate-
-desktop/tree/master/mateapplet "https://github.com/mate-desktop/python-mate-
-desktop/tree/master/mateapplet") module found in [python-mate-
-desktop](https://github.com/mate-desktop/python-mate-desktop
-"https://github.com/mate-desktop/python-mate-desktop") package will be
+The old [mateapplet](https://github.com/mate-desktop/python-mate-desktop/tree/master/mateapplet) module found in [python-mate-
+desktop](https://github.com/mate-desktop/python-mate-desktop) package will be
 removed.
 
 You need to migrate your python MATE applets to introspection. This is simple
@@ -32,12 +29,8 @@ and you can use the following example applet to learn how this will works.
 
 #### /home/user/applet/testapplet.py
 
-[testapplet.py](/_export/code/docs:devel:mate-panel?codeblock=1 "Download
-Snippet")
 
-    
-    
-    
+```python
     #!/usr/bin/env python
      
     # this code is based on example appet by Vincent Untz for GNOME Panel 3
@@ -71,36 +64,30 @@ Snippet")
     MatePanelApplet.Applet.factory_main("TestAppletFactory", True,
                                         MatePanelApplet.Applet.__gtype__,
                                         applet_factory, None)
+```
 
 #### /usr/share/mate-panel/applets/org.mate.panel.TestApplet.mate-panel-applet
 
-[org.mate.panel.TestApplet.mate-panel-applet](/_export/code/docs:devel:mate-
-panel?codeblock=2 "Download Snippet")
 
-    
-    
-    
+```
     [Applet Factory]
     Id=TestAppletFactory
     InProcess=false
     Location=/home/user/applet/testapplet.py
     Name=Test Applet Factory
     Description=A MATE Python Applet example factory
-     
+
     [TestApplet]
     Name=Test
     Description=A MATE Python Applet example
     Icon=mate
     MateComponentId=OAFIID:MATE_TestApplet;
+```
 
 ####
 /usr/share/dbus-1/services/org.mate.panel.applet.TestAppletFactory.service
 
-[org.mate.panel.applet.TestAppletFactory.service](/_export/code/docs:devel:mate-
-panel?codeblock=3 "Download Snippet")
 
-    
-    
     
     [D-BUS Service]
     Name=org.mate.panel.applet.TestAppletFactory
@@ -108,8 +95,7 @@ panel?codeblock=3 "Download Snippet")
 
 ### GSettings in Python
 
-Read [this guide](http://www.micahcarrick.com/gsettings-python-gnome-3.html
-"http://www.micahcarrick.com/gsettings-python-gnome-3.html") to see how use
+Read [this guide](http://www.micahcarrick.com/gsettings-python-gnome-3.html) to see how use
 GIO/GSettings in Python with introspection. You can use the following function
 to have the GSettings path of the current applet:
 
@@ -130,12 +116,8 @@ You need to create a GSettings object with path and schema:
 You can use the following script as starting point to migrate old applets
 using mateapplet and pygtk.
 
-[pygi-mate-convert.sh](/_export/code/docs:devel:mate-panel?codeblock=6
-"Download Snippet")
 
-    
-    
-    
+```bash
     #!/bin/sh
      
     # adapted from
@@ -374,3 +356,4 @@ using mateapplet and pygtk.
         -pe "s/pynotify\./Notify\./g;" \
         $f
     done
+```

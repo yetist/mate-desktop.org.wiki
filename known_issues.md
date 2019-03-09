@@ -2,22 +2,23 @@
 
 ## Panels disappear with murrine themes
 
-**Distributions:**  
-![](/_media/distros:ubuntu.png)
+**Distributions:**
+
+![](./media/distros-ubuntu.png)
 
 **Solution:**
 
 The fix is present in Ubuntu Precise and in Linux Mint Lisa. In Oneiric, you
 can change the GTK theme (right click on desktop ⇒ change background to open
 the preferences window), or download the fixed GTK debs from Linux Mint
-repository [here](http://packages.linuxmint.com/pool/upstream/g/gtk+2.0/
-"http://packages.linuxmint.com/pool/upstream/g/gtk+2.0/") and install them
+repository [here](http://packages.linuxmint.com/pool/upstream/g/gtk+2.0/) and install them
 manyally with `dpkg`.
 
 ## QT apps not styled
 
 **Distributions:**  
-![](/_media/distros:debian.png)![](/_media/distros:ubuntu.png)
+
+![](./media/distros-ubuntu.png)
 
 **Solution:**
 
@@ -29,11 +30,11 @@ and set _GTK+_ as  GUI style under _System ⇒ Preferences ⇒ QT4 Settings_.
 
 Here 's some extra, if you wish to work on resolving this problem:
 
-  * [Bugzilla #702493](https://bugzilla.redhat.com/show_bug.cgi?id=702493 "https://bugzilla.redhat.com/show_bug.cgi?id=702493")
+  * [Bugzilla #702493](https://bugzilla.redhat.com/show_bug.cgi?id=702493)
 
-  * [QTBUG-5545](https://bugreports.qt-project.org/browse/QTBUG-5545 "https://bugreports.qt-project.org/browse/QTBUG-5545")
+  * [QTBUG-5545](https://bugreports.qt-project.org/browse/QTBUG-5545)
 
-  * [qt/src/gui/styles/qgtkstyle_p.cpp](http://qt.gitorious.org/qt/qt/blobs/72c91efce8ea1cb5daf9a6f48d19b414fe4e6d7a/src/gui/styles/qgtkstyle_p.cpp#line680 "http://qt.gitorious.org/qt/qt/blobs/72c91efce8ea1cb5daf9a6f48d19b414fe4e6d7a/src/gui/styles/qgtkstyle_p.cpp#line680") source where GTK styles are read, looks only deprecated GConf
+  * [qt/src/gui/styles/qgtkstyle_p.cpp](http://qt.gitorious.org/qt/qt/blobs/72c91efce8ea1cb5daf9a6f48d19b414fe4e6d7a/src/gui/styles/qgtkstyle_p.cpp#line680) source where GTK styles are read, looks only deprecated GConf
 
 For the icon theme (in particular the cursor) to be applied in QT apps, it may
 not be enough to use qtconfig. You might need to create the file
@@ -48,8 +49,7 @@ not be enough to use qtconfig. You might need to create the file
 
 If a dark theme with a dark background for caja is selected, caja opens with
 the wrong fontcolor in caja-view. Fontcolor is black instead of white. This
-issue is reported here: [#81](https://github.com/mate-desktop/caja/issues/81
-"https://github.com/mate-desktop/caja/issues/81").
+issue is reported here: [#81](https://github.com/mate-desktop/caja/issues/81).
 
 **Solution:**
 

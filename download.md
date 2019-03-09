@@ -1,42 +1,34 @@
 # Install
 
 Should you have issues relating to MATE installation, you may inquire in our
-[#mate](http://webchat.freenode.net?randomnick=1&channels=mate&prompt=1
-"http://webchat.freenode.net?randomnick=1&channels=mate&prompt=1") IRC channel
+[#mate](http://webchat.freenode.net?randomnick=1&channels=mate&prompt=1) IRC channel
 on the freenode network.
 
 There are some prominent Linux distributions that include MATE in their
 official repositories:
 
-[![](/_media/distros_big:archlinux.png)](http://www.archlinux.org/
-"http://www.archlinux.org/")  
-Arch Linux |  [![](/_media/distros_big:debian.png)](http://www.debian.org/
-"http://www.debian.org/")  
-Debian |  [![](/_media/distros_big:fedora.png)](http://www.fedoraproject.org/
-"http://www.fedoraproject.org/")  
-Fedora |  [![](/_media/distros_big:gentoo.png)](http://www.gentoo.org/
-"http://www.gentoo.org/")  
-Gentoo |  [![](/_media/distros_big:linux-mint.png)](http://www.linuxmint.com/
-"http://www.linuxmint.com/")  
-Linux Mint |  [![](/_media/distros_big:opensuse.png)](http://www.opensuse.org/
-"http://www.opensuse.org/")  
-openSUSE |  [![](/_media/distros_big:ubuntu.png)](http://www.ubuntu.com/
-"http://www.ubuntu.com/")  
+[![](./media/distros_big-archlinux.png)](http://www.archlinux.org/)  
+Arch Linux |  [![](./media/distros_big-debian.png)](http://www.debian.org/)  
+Debian |  [![](./media/distros_big-fedora.png)](http://www.fedoraproject.org/)  
+Fedora |  [![](./media/distros_big-gentoo.png)](http://www.gentoo.org/)  
+Gentoo |  [![](./media/distros_big-linux-mint.png)](http://www.linuxmint.com/)  
+Linux Mint |  [![](./media/distros_big-opensuse.png)](http://www.opensuse.org/)  
+openSUSE |  [![](./media/distros_big-ubuntu.png)](http://www.ubuntu.com/)  
 Ubuntu  
 ---|---|---|---|---|---|---  
   
-And also many others: [ALT Linux](http://en.altlinux.org/
-"http://en.altlinux.org/"), [Mageia](http://www.mageia.org/
-"http://www.mageia.org/"), [PCLinuxOS](http://www.pclinuxos.com/get-
-pclinuxos/mate/ "http://www.pclinuxos.com/get-pclinuxos/mate/"), [PLD
-Linux](https://www.pld-linux.org/ "https://www.pld-linux.org/"), [Point
-Linux](http://pointlinux.org/ "http://pointlinux.org/"),
-[Sabayon](http://www.sabayon.org/ "http://www.sabayon.org/"),
-[Salix](http://www.salixos.org/ "http://www.salixos.org/"),
-[Frugalware](https://www.frugalware.org/ "https://www.frugalware.org/"),
-[FreeBSD](https://www.freebsd.org/ "https://www.freebsd.org/"),
-[DragonflyBSD](https://www.dragonflybsd.org/ "https://www.dragonflybsd.org/"),
-[NetBSD](https://www.netbsd.org/ "https://www.netbsd.org/")
+And also many others:
+[ALT Linux](http://en.altlinux.org/),
+[Mageia](http://www.mageia.org/),
+[PCLinuxOS](http://www.pclinuxos.com/get-pclinuxos/mate/),
+[PLD Linux](https://www.pld-linux.org/),
+[Point Linux](http://pointlinux.org/),
+[Sabayon](http://www.sabayon.org/),
+[Salix](http://www.salixos.org/),
+[Frugalware](https://www.frugalware.org/),
+[FreeBSD](https://www.freebsd.org/),
+[DragonflyBSD](https://www.dragonflybsd.org/),
+[NetBSD](https://www.netbsd.org/)
 
 To install MATE in these distributions, you should use their package manager.
 
@@ -69,7 +61,7 @@ To install MATE, choose **one** of the apt-get options below.
 
 ## Ubuntu
 
-  * [Replace Unity by MATE](/replace_unity_by_mate "replace_unity_by_mate")
+  * [Replace Unity by MATE](./replace_unity_by_mate)
 
 ### Ubuntu 14.04 LTS (Trusty Tahr)
 
@@ -249,8 +241,7 @@ New with fedora 21
 Older releases (f20) you can dowload via torrent.
 <http://torrents.fedoraproject.org/>
 
-The Fedora MATE maintainer, also maintains <http://wiki.mate-
-desktop.org/fedora_additional_repository>.
+The Fedora MATE maintainer, also maintains <http://wiki.mate-desktop.org/fedora_additional_repository>.
 
 Note: Don't choose fedora workstation, this is nothing more than a gnome
 livecd ;)
@@ -269,8 +260,7 @@ add the necessary entries to package.keywords.
 
 # Arch Linux
 
-See the [Arch Linux Package Repository](/archlinux_custom_repo
-"archlinux_custom_repo") page.
+See the [Arch Linux Package Repository](./archlinux_custom_repo) page.
 
 To install the base MATE components simply install the **mate** group.
 
@@ -290,7 +280,7 @@ openSUSE users can install the MATE Desktop through YaST2 META Installer, we
 strongly suggest this method. Please visit the MATE Desktop Portal page in
 openSUSE wiki for further information.
 
-  * [openSUSE MATE Desktop Portal](http://en.opensuse.org/Portal:MATE "http://en.opensuse.org/Portal:MATE")
+  * [openSUSE MATE Desktop Portal](http://en.opensuse.org/Portal:MATE)
 
 Besides installation instructions the MATE Desktop Portal on openSUSE wiki
 also provides other useful information!
@@ -319,8 +309,8 @@ task-mate`
 Due to dependencies of some other applications to deprecated MATE packages,
 MATE 1.8 will not be provided as an update or backport to avoid possible
 crashes/problems. However, there is an unsupported, unofficial repository
-providing MATE 1.8 version. Please read [below section](/download#mageia_3
-"download") and use same commands to add the repository.
+providing MATE 1.8 version. Please read [below section](./download#mageia_3)
+and use same commands to add the repository.
 
 ## Mageia 3
 
@@ -337,7 +327,7 @@ To install MATE Desktop for your Mageia 3 system,
     
      urpmi.addmedia --distrib 'http://tarakbumba.mageia.org.pl/$RELEASE/$ARCH'
 
-  * Use the code **exactly** seen as above. See about [ this post](https://forums.mageia.org/en/viewtopic.php?f=10&t=4867&start=125#p46058 "https://forums.mageia.org/en/viewtopic.php?f=10&t=4867&start=125#p46058") for urpmi variables
+  * Use the code **exactly** seen as above. See about [ this post](https://forums.mageia.org/en/viewtopic.php?f=10&t=4867&start=125#p46058) for urpmi variables
 
   * Then install either _task-mate-minimal_ for a minimal installation or _task-mate_ for full MATE Desktop via rpmdrake or urpmi.
 
@@ -349,34 +339,28 @@ MATE 1.6 packages are available in official stable repository; use _apt-get_
 or _synaptic_ to install _mate-default_ for reasonable set of packages, there
 's also _mate-minimal_ metapackage for those picky enough.
 
-[Centaurus](http://en.altlinux.org/ALT_Linux_7.0_Centaurus
-"http://en.altlinux.org/ALT_Linux_7.0_Centaurus") the flagship ALT Linux
+[Centaurus](http://en.altlinux.org/ALT_Linux_7.0_Centaurus) the flagship ALT Linux
 distribution is MATE based in its 7.0 version; there's a somewhat minimalistic
-[starterkit](http://en.altlinux.org/Starterkits#main
-"http://en.altlinux.org/Starterkits#main") too.
+[starterkit](http://en.altlinux.org/Starterkits#main) too.
 
 ## Sisyphus
 
-MATE packages are also available within [development
-repository](http://packages.altlinux.org/mate
-"http://packages.altlinux.org/mate"); installation instructions are the same
-and there are weekly [Regular LiveCD](http://en.altlinux.org/Regular
-"http://en.altlinux.org/Regular") builds (these are 32- and 64-bit x86
+MATE packages are also available within [development repository](http://packages.altlinux.org/mate);
+installation instructions are the same
+and there are weekly [Regular LiveCD](http://en.altlinux.org/Regular)
+builds (these are 32- and 64-bit x86
 bootable/installable images supporting CD/Flash and BIOS/UEFI).
 
 ARMv7 (hardfloat) builds are
-[available](http://ftp.altlinux.org/pub/distributions/ALTLinux/Sisyphus/files/armh/
-"http://ftp.altlinux.org/pub/distributions/ALTLinux/Sisyphus/files/armh/") as
+[available](http://ftp.altlinux.org/pub/distributions/ALTLinux/Sisyphus/files/armh/) as
 well.
 
 # PLD Linux
 
-MATE is present in [PLD Th](https://www.pld-linux.org/th "https://www.pld-
-linux.org/th"), currently version is **1.8**
+MATE is present in [PLD Th](https://www.pld-linux.org/th), currently version is **1.8**
 
-You can install MATE desktop using [metapackage-mate](http://git.pld-
-linux.org/packages/metapackage-mate "http://git.pld-
-linux.org/packages/metapackage-mate") package:
+You can install MATE desktop using 
+[metapackage-mate](http://git.pld-linux.org/packages/metapackage-mate) package:
 
     
     
@@ -394,8 +378,7 @@ and to install with some more extras:
 
 MATE Desktop is available in the FreeBSD Ports tree, and can be installed via
 the mate meta-port available on
-[FreshPorts](http://www.freshports.org/x11/mate/
-"http://www.freshports.org/x11/mate/").
+[FreshPorts](http://www.freshports.org/x11/mate/).
 
 Installation is supported via the ports tree directly or the binary package
 repositories.
@@ -439,8 +422,7 @@ repositories.
 
 ## NetBSD
 
-Mate is avaible in pkgsrc and [pkgsrc-wip](http://pkgsrc.se/wip/mate
-"http://pkgsrc.se/wip/mate") “mate” is a Meta-package
+Mate is avaible in pkgsrc and [pkgsrc-wip](http://pkgsrc.se/wip/mate) “mate” is a Meta-package
 
 In pkgsrc
 
@@ -510,8 +492,8 @@ avahi (multicast) traffic:
 
 # Cygwin
 
-MATE is available in the [official Cygwin distribution](http://cygwin.com/
-"http://cygwin.com/"); install the `mate-session-manager` package and its
+MATE is available in the [official Cygwin distribution](http://cygwin.com/);
+install the `mate-session-manager` package and its
 dependencies with Cygwin setup.
 
 # Source code tarballs
@@ -521,5 +503,4 @@ You can download MATE source code tarballs on pub.mate-desktop.org:
 
 # GIT Repository
 
-Get from <https://github.com/mate-desktop/>. See [Building](/building
-"building") for more information.
+Get from <https://github.com/mate-desktop/>. See [Building](./building) for more information.

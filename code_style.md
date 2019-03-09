@@ -10,34 +10,33 @@ example.
 
 Use pointers at the left side.
 
-    
-    
+```
     void* custom_function(char* name);
-    
-    
+
+
     int* address = (void*) custom_function((char*) unknown_string);
+```
 
 ## Void missreading
 
-    
-    
+```
     #define SOME_TYPE_DEF (a) // replace SOME_TYPE_DEF with (a)
-    
-    
+
     #define SOME_TYPE_DEF(a) // replace SOME_TYPE_DEF(a) with none
+```
 
 So these functions should be easy to understand
 
-    
-    
+```
     // define prototype
     long int mycustom_someclass_somefunction(char a);
-     
+
     // define block code
     long int mycustom_someclass_somefunction(char a)
     {
     	return (long int) some_function(a);
     }
+```
 
 ## Comments
 
@@ -45,40 +44,40 @@ Use whatever you want.
 
 ## Use tabs after each line break, and space to align code hard to read
 
-    
-    
+```
     if (declaration_is_true(some_value))
     {
     	static char             b; // <tab> <spaces>
     	int                     a; // <tab> <spaces>
     	unsigned int            some_long_value; // <tab> <spaces>
     	struct my_custom_struct some_misterious_struct;
+```
 
 ## Long line is fine too
 
 large declarations show you how much of the stack a function uses, so deal
 with it. Next code is right.
 
-    
-    
-    char* omg_my_application_do_all(struct some_custom_struc* object, int* height, int* width, int* x, int* y, char* title, char* tooltip, char* description, char* sub_description, int flags)
-    {
-    	// ...
+```
+char* omg_my_application_do_all(struct some_custom_struc* object, int* height, int* width, int* x, int* y, char* title, char* tooltip, char* description, char* sub_description, int flags)
+{
+	// ...
+```
 
 but you can use code like block on #define
 
-    
-    
-    #define SOME_MACRO_WITH_FUNCTION(x, y, z) \
-    { \
-    	long dist = x * y * z; \
-    	if (dist <= 0) \
-    	{ \
-    		dist = 1; \
-    		err = DIST_IS_ZERO; \
-    	} \
-    	prev_defined = dist; \
-    }
+```
+#define SOME_MACRO_WITH_FUNCTION(x, y, z) \
+{ \
+	long dist = x * y * z; \
+	if (dist <= 0) \
+	{ \
+		dist = 1; \
+		err = DIST_IS_ZERO; \
+	} \
+	prev_defined = dist; \
+}
+```
 
 ## Use spaces on shell scripts
 

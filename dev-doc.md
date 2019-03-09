@@ -2,7 +2,7 @@
 
 #### Versioning and Releases
 
-  * Even numbered releases represent the current stable release. For example, 1.6.0, 1.6.1, etc. 
+  * Even numbered releases represent the current stable release. For example, 1.6.0, 1.6.1, etc.
 
   * Odd numbered releases represent the current unstable, testing release. For example, 1.7.0, 1.7.1, etc.
 
@@ -108,5 +108,4 @@ We want to avoid this sort of fallout:
 #### Mate Documentation Team
 
 The MATE Documentation Team is beginning to form. A link to team guidelines
-will be here: [ Mate Documentation Team Guide](/dev-doc:doc-team-guide "dev-
-doc:doc-team-guide")
+will be here: [ Mate Documentation Team Guide](./dev-doc-doc-team-guide)

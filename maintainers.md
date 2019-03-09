@@ -21,7 +21,7 @@ building.
 
     
     
-      git clone [[email protected]](/cdn-cgi/l/email-protection):mate-desktop/mate-thing.git
+      git clone git@github:mate-desktop/mate-thing.git
 
 ## Prepare for release
 

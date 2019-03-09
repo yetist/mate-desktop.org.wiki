@@ -18,12 +18,11 @@ MATE Documentation Team Members
 
   * <others tbd> ubuntu folks flexiondotorg has mentioned + anyone else (of course real names as the project progresses)
 
-back to [MATE Development](/dev-doc "dev-doc")
+back to [MATE Development](./dev-doc)
 
 ## Project Home (master)
 
-[mate-user-guide](https://github.com/mate-desktop/mate-user-guide
-"https://github.com/mate-desktop/mate-user-guide")
+[mate-user-guide](https://github.com/mate-desktop/mate-user-guide)
 
 ## Project Tools
 
@@ -49,7 +48,7 @@ back to [MATE Development](/dev-doc "dev-doc")
 
       * <http://stackoverflow.com/questions/8917342/export-page-to-html>
 
-  * [MATE Development](/dev-doc "dev-doc")
+  * [MATE Development](./dev-doc)
 
   * git/github
 
@@ -57,19 +56,16 @@ back to [MATE Development](/dev-doc "dev-doc")
 
     * Wiki &/or dedicated sub-domain should 'mirror' the mate-user-guide.
 
-  * Status page for mate-user-guide: [Mate Documentation Team Status Page](/status:doc-team "status:doc-team")
+  * Status page for mate-user-guide: [Mate Documentation Team Status Page](./status:doc-team "status:doc-team")
 
 ## Project Outline
 
 Item | Value/Detail | Progress/Activity | Log  
 ---|---|---|---  
-**A:** |  Defaults | Complete |  see thread below and [doc-team-guide](/dev-
-doc:doc-team-guide "dev-doc:doc-team-guide")  
-**Section B:** |  Original Source | Complete |  [doc-team-guide](/dev-doc:doc-
-team-guide "dev-doc:doc-team-guide")  
+**A:** |  Defaults | Complete |  see thread below and [doc-team-guide](./dev-doc:doc-team-guide "dev-doc:doc-team-guide")  
+**Section B:** |  Original Source | Complete |  [doc-team-guide](./dev-doc:doc-team-guide "dev-doc:doc-team-guide")  
 **Section C:** |  Organization | In Progress | Log  
-**Section D:** |  Transifex | TBD | [doc-team-guide](/dev-doc:doc-team-guide
-"dev-doc:doc-team-guide")  
+**Section D:** |  Transifex | TBD | [doc-team-guide](./dev-doc:doc-team-guide "dev-doc:doc-team-guide")  
 **Section E:** |  Help Links | In Progress | Log  
 **Section F:** |  Other Uses | Done | Log  
 **Section G:** |  Manpages | In Progress | Log  
@@ -104,14 +100,12 @@ source is mallard and licensing is correct.
 Mate name |  source for mug- git-tree + zips/gz  
 ---|---  
 atril |
-[evince](https://git.gnome.org/browse/evince/tree/help/C?id=EVINCE_3_0_0
-"https://git.gnome.org/browse/evince/tree/help/C?id=EVINCE_3_0_0")[EVINCE_3_0_0.zip](https://git.gnome.org/browse/evince/snapshot/EVINCE_3_0_0.zip
-"https://git.gnome.org/browse/evince/snapshot/EVINCE_3_0_0.zip")  
+[evince](https://git.gnome.org/browse/evince/tree/help/C?id=EVINCE_3_0_0)[EVINCE_3_0_0.zip](https://git.gnome.org/browse/evince/snapshot/EVINCE_3_0_0.zip)  
 pluma |  
 etc |  
   
 **_Strike throughs are now on the status page. If you notice any that are not
-please _fix_ it._**![=\)](/lib/images/smileys/icon_smile2.gif)
+please _fix_ it._**![=\)](./images/smileys/icon_smile2.gif)
 
 ### C: Organization
 
@@ -174,7 +168,7 @@ please _fix_ it._**![=\)](/lib/images/smileys/icon_smile2.gif)
 
   2. M-U-G can be used in dokuwiki(wiki.mate-desktop.org)
 
-    1. need to make sure the info already @ [wiki.mate-desktop.org/docs](http://wiki.mate-desktop.org/docs "http://wiki.mate-desktop.org/docs") is incorporated into/covered by the M-U-G
+    1. need to make sure the info already @ [wiki.mate-desktop.org/docs](http://wiki.mate-desktop.org/docs) is incorporated into/covered by the M-U-G
 
   3. M-U-G can be used in another sub-domain
 

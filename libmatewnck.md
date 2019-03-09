@@ -10,12 +10,9 @@
 
 ## Building
 
-[build-libmatewnck.sh](/_export/code/libmatewnck?codeblock=0 "Download
-Snippet")
+`build-libmatewnck.sh`
 
-    
-    
-    
+```bash
     #!/bin/sh
     # Define version
     release="1.1"
@@ -33,4 +30,4 @@ Snippet")
     make
     # Install
     sudo make install
-
+```

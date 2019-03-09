@@ -161,8 +161,7 @@ its configuration dialog.
 
 _I found a bug in **mate-bluetooth** what I can do?_
 
-You should submit a bug report to <https://github.com/mate-desktop/mate-
-bluetooth/issues>.
+You should submit a bug report to <https://github.com/mate-desktop/mate-bluetooth/issues>.
 
 ## Credits
 

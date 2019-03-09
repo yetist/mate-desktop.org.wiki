@@ -10,12 +10,9 @@
 
 ## Building
 
-[build-libmateweather.sh](/_export/code/libmateweather?codeblock=0 "Download
-Snippet")
+`build-libmateweather.sh`
 
-    
-    
-    
+```bash
     #!/bin/sh
     # Define version
     release="1.1"
@@ -35,4 +32,4 @@ Snippet")
     make
     # Install
     sudo make install
-
+```

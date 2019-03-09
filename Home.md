@@ -1,51 +1,50 @@
 # Home
 
-![Mate](images/mate.png)
+![Mate](./images/mate.png)
 
-Welcome to [Mate Desktop Environment](http://www.mate-desktop.org/
-"http://www.mate-desktop.org/") wiki!
+Welcome to [Mate Desktop Environment](http://www.mate-desktop.org/) wiki!
 
 ## Documentation
 
-  * [Installation](download "download")
+  * [Installation](./download)
 
-  * [Manuals](docs)
+  * [Manuals](./docs)
 
-  * [Applications](applications "applications")
+  * [Applications](./applications)
 
-  * [Screenshots](screenshots "screenshots")
+  * [Screenshots](./screenshots)
 
-  * [Session](session "session")
+  * [Session](./session)
 
-  * [Plugins](plugins "plugins")
+  * [Plugins](./plugins)
 
-  * [Compiz](compiz "compiz")
+  * [Compiz](./compiz)
 
 ## Support
 
-  * [IRC](irc "irc"): Join #mate channel on irc.freenode.net ([Webchat](http://webchat.freenode.net?randomnick=1&channels=mate&prompt=1 "http://webchat.freenode.net?randomnick=1&channels=mate&prompt=1"))
+  * [IRC](./irc): Join #mate channel on irc.freenode.net ([Webchat](http://webchat.freenode.net?randomnick=1&channels=mate&prompt=1))
 
-  * [Issue tracker](https://github.com/mate-desktop/ "https://github.com/mate-desktop/"), [FAQ](/faq "faq"), [Known issues](/known_issues "known_issues")
+  * [Issue tracker](https://github.com/mate-desktop/), [FAQ](./faq), [Known issues](./known_issues)
 
 ## Development
 
-  * [MATE Development](dev-doc "dev-doc"), [Roadmap](/roadmap "roadmap")
+  * [MATE Development](./dev-doc), [Roadmap](./roadmap)
 
-  * Source code: [GitHub](https://github.com/mate-desktop/ "https://github.com/mate-desktop/"), [git.mate-desktop.org](http://git.mate-desktop.org/ "http://git.mate-desktop.org/")
+  * Source code: [GitHub](https://github.com/mate-desktop/), [git.mate-desktop.org](http://git.mate-desktop.org/)
 
-  * Stable release: [Status of MATE 1.16](/status:1.16 "status:1.16")
+  * Stable release: [Status of MATE 1.16](./status-1.16)
 
-  * Unstable release: [Status of MATE 1.18](/status:1.18 "status:1.18")
+  * Unstable release: [Status of MATE 1.18](./status-1.18)
 
-  * [Building](/building "building"), [Debug](/debug "debug")
+  * [Building](./building), [Debug](./debug)
 
-  * [Contribute](/contribute "contribute"), [MATE University](/university "university")
+  * [Contribute](./contribute), [MATE University](./university)
 
-  * [Translation](/translation "translation")
+  * [Translation](./translation)
 
-  * [Maintainers](/maintainers "maintainers"), [Distribution Maintainers](/distributions "distributions")
+  * [Maintainers](./maintainers), [Distribution Maintainers](./distributions)
 
-  * [People](/users "users"), [Google Summer of Code](/gsoc "gsoc")
+  * [People](./users), [Google Summer of Code](./gsoc)
 
-  * Other: [Code style](/code_style "code_style"), [Deprecated code](/deprecated_code "deprecated_code"), [Unused Variables](/unused_variables "unused_variables"), [Migrating](/migrating "migrating"), [GTK themes](/gtk_themes "gtk_themes")
+  * Other: [Code style](./code_style), [Deprecated code](./deprecated_code), [Unused Variables](./unused_variables), [Migrating](./migrating), [GTK themes](./gtk_themes)
 

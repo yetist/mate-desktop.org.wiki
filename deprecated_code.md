@@ -3,10 +3,7 @@
 ## Fixing deprecated code
 
 If you want to fix a deprecation, fill out an issue on
-[github](https://github.com/perberos/Mate-Desktop-
-Environment/issues?sort=updated&direction=desc&state=open
-"https://github.com/perberos/Mate-Desktop-
-Environment/issues?sort=updated&direction=desc&state=open") explaining why.
+[github](https://github.com/perberos/Mate-Desktop-Environment/issues?sort=updated&direction=desc&state=open) explaining why.
 
 ## Lists
 
@@ -20,7 +17,7 @@ Environment/issues?sort=updated&direction=desc&state=open") explaining why.
 
 ## Status
 
-[Current status](/status:1.6 "status:1.6")
+[Current status](./status-1.6)
 
 #### DEPRECATED; use above status page
 
@@ -78,17 +75,14 @@ We want to support backwards compatibility.
 
 Say we have this obsolete constant, _GTK_CHECK_CAST_ , and we need to change
 it to _G_TYPE_CHECK_INSTANT_CAST_. Since the
-[documentation](http://developer.gnome.org/gtk/2.24/gtk-Types.html#GTK-CHECK-
-CAST:CAPS "http://developer.gnome.org/gtk/2.24/gtk-Types.html#GTK-CHECK-
-CAST:CAPS") does not state the version in which the code became deprecated, we
+[documentation](http://developer.gnome.org/gtk/2.24/gtk-Types.html#GTK-CHECK-CAST:CAPS)
+does not state the version in which the code became deprecated, we
 can simply change _GTK_CHECK_CAST_ to _G_TYPE_CHECK_INSTANT_CAST_.
 
 On other hand, say we have this obsolete function, _g_format_size_for_display_
 , and we want to change it to _g_format_size_. Since the
-[documentation](http://developer.gnome.org/glib/2.30/glib-Miscellaneous-
-Utility-Functions.html#g-format-size-for-display
-"http://developer.gnome.org/glib/2.30/glib-Miscellaneous-Utility-
-Functions.html#g-format-size-for-display") states that the code has been
+[documentation](http://developer.gnome.org/glib/2.30/glib-Miscellaneous-Utility-Functions.html#g-format-size-for-display)
+states that the code has been
 marked deprecated since version 2.30, we must be careful.
 
 To support backwards compatibility, we cannot use the solution to the first
@@ -124,9 +118,7 @@ The following should be included at compile time, or using autogen.sh:
 
 source: <http://developer.pidgin.im/wiki/GTK3>
 
-Also see [GNOME: Remove deprecated GTK+
-symbols](http://live.gnome.org/GnomeGoals/RemoveDeprecatedSymbols/GTK%2B
-"http://live.gnome.org/GnomeGoals/RemoveDeprecatedSymbols/GTK%2B")
+Also see [GNOME: Remove deprecated GTK+ symbols](http://live.gnome.org/GnomeGoals/RemoveDeprecatedSymbols/GTK%2B)
 
 Alternatively, if you would like to get a list of deprecated symbols without
 having to compile, you can use the following command:
@@ -142,6 +134,4 @@ the file specified as argument to '-f' as a search pattern, match whole-words
 only (-w), and prefix output matches with line number (-n).
 
 The .txt files with lists of deprecated symbols can be found
-[here.](https://github.com/szesch/mate-dev-scripts/tree/master/deprecated-
-symbols "https://github.com/szesch/mate-dev-scripts/tree/master/deprecated-
-symbols")
+[here.](https://github.com/szesch/mate-dev-scripts/tree/master/deprecated-symbols)

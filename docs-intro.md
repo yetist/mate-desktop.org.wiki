@@ -2,8 +2,8 @@
 
 ## What is MATE?
 
-MATE is a fork of the now unmaintained [GNOME 2](http://www.gnome.org
-"http://www.gnome.org"). MATE provides an intuitive and attractive desktop
+MATE is a fork of the now unmaintained [GNOME 2](http://www.gnome.org).
+MATE provides an intuitive and attractive desktop
 environment using traditional metaphors for Linux and other Unix-like
 operating systems.
 
@@ -34,9 +34,8 @@ counterparts.
 
 ## Where does the name come from?
 
-The name “MATE” comes from [yerba
-maté](http://en.wikipedia.org/wiki/Yerba_mate
-"http://en.wikipedia.org/wiki/Yerba_mate"), a species of holly native to
+The name “MATE” comes from [yerba maté](http://en.wikipedia.org/wiki/Yerba_mate),
+a species of holly native to
 subtropical South America. Its leaves contain caffeine and are used to make
 infusions and a beverage called mate. The name is pronounced like “Mah-tay”,
 not like “Mait”.

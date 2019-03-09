@@ -28,16 +28,14 @@ _without_ the file extension. Press [ENTER]. Done.
 
 In MATE 1.6 MateConf has been replaced by GSettings/dconf. You should now use
 `dconf-editor` and/or the command line tool `gsettings`. You can find more
-about it in the manual for [GSettings](/docs:gsettings "docs:gsettings")
+about it in the manual for [GSettings](./docs-gsettings)
 
 ### All my desktop settings are gone
 
 This is because of the move to gsettings. There is a beta migration script
-[here](https://github.com/mate-desktop/mate-desktop/blob/master/mate-
-conf/mate-conf-import "https://github.com/mate-desktop/mate-
-desktop/blob/master/mate-conf/mate-conf-import"), issues please report in the
-[forums](http://forums.mate-desktop.org/viewtopic.php?f=16&t=1650
-"http://forums.mate-desktop.org/viewtopic.php?f=16&t=1650").
+[here](https://github.com/mate-desktop/mate-desktop/blob/master/mate-conf/mate-conf-import),
+issues please report in the
+[forums](http://forums.mate-desktop.org/viewtopic.php?f=16&t=1650).
 
 ## My document icons previews are not showing
 

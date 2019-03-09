@@ -1,8 +1,8 @@
 # Contribute
 
 MATE Desktop uses [git](http://git-scm.com/ "http://git-scm.com/") as its
-version control system, and [GitHub](https://github.com/mate-desktop
-"https://github.com/mate-desktop") for repositories hosting. The best place to
+version control system, and [GitHub](https://github.com/mate-desktop)
+for repositories hosting. The best place to
 ask for development help is on IRC #mate-dev channel (irc.freenode.net).
 
 ## Code
@@ -17,8 +17,7 @@ _mate-terminal_ with the package you want to get the code):
 ### Fork
 
 To make your fork of a MATE project in GitHub, follow [this
-tutorial](http://help.github.com/fork-a-repo/ "http://help.github.com/fork-a-
-repo/").
+tutorial](http://help.github.com/fork-a-repo/").
 
 ### Example workflow
 
@@ -28,9 +27,9 @@ is, as branches are cheap to create and cheap to merge, to do your work in a
 separate branch than the `master` or `1.6` branches.
 
 To be clear, this is not meant to be a general guide to `git`. You can get the
-basics of how git works from the [progit](http://git-scm.com/book/en/Git-
-Basics "http://git-scm.com/book/en/Git-Basics") documentation on the [git
-website](http://git-scm.com/doc "http://git-scm.com/doc").
+basics of how git works from the
+[progit](http://git-scm.com/book/en/Git-Basics) documentation on the [git
+website](http://git-scm.com/doc).
 
   1. Fork the git repository as described in the github documentation mentioned above.
 
@@ -64,25 +63,25 @@ This is a list of useful links.
 
 ### Libraries
 
-  * [GLib Reference Manual](http://developer.gnome.org/glib/2.32/ "http://developer.gnome.org/glib/2.32/")
+  * [GLib Reference Manual](http://developer.gnome.org/glib/2.32/)
 
-  * [GIO Reference Manual](http://developer.gnome.org/gio/2.32/ "http://developer.gnome.org/gio/2.32/")
+  * [GIO Reference Manual](http://developer.gnome.org/gio/2.32/)
 
-  * [GTK+ 2 Reference Manual](http://developer.gnome.org/gtk2/2.24/ "http://developer.gnome.org/gtk2/2.24/")
+  * [GTK+ 2 Reference Manual](http://developer.gnome.org/gtk2/2.24/)
 
-  * [GTK+ 3 Reference Manual](http://developer.gnome.org/gtk3/stable/ "http://developer.gnome.org/gtk3/stable/")
+  * [GTK+ 3 Reference Manual](http://developer.gnome.org/gtk3/stable/)
 
 ### MATE
 
-  * [Deprecated code](/deprecated_code "deprecated_code")
+  * [Deprecated code](./deprecated_code)
 
-  * [Replace MateConf with GSettings](/mateconf_to_gsettings "mateconf_to_gsettings")
+  * [Replace MateConf with GSettings](./mateconf_to_gsettings)
 
-  * [Replace MateCorba with DBus](/matecorba_to_dbus "matecorba_to_dbus")
+  * [Replace MateCorba with DBus](./matecorba_to_dbus)
 
-  * [Support systemd-logind](/systemd-logind "systemd-logind")
+  * [Support systemd-logind](./systemd-logind)
 
-  * [MATE 1.6 build order](/building:1.6 "building:1.6")
+  * [MATE 1.6 build order](./building-1.6)
 
 ## Patches
 
@@ -101,6 +100,5 @@ Before you send the patch, please be sure to respect those points:
 ### Send a patch
 
 The best way to propose a patch is to send it with a pull request. Read [this
-tutorial](https://help.github.com/articles/using-pull-requests
-"https://help.github.com/articles/using-pull-requests") to learn how to send a
+tutorial](https://help.github.com/articles/using-pull-requests) to learn how to send a
 pull request.

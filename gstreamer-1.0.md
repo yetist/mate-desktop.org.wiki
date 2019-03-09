@@ -2,15 +2,13 @@
 
 ## Status
 
-[mate-media](https://github.com/mate-desktop/mate-media
-"https://github.com/mate-desktop/mate-media") |  
+[mate-media](https://github.com/mate-desktop/mate-media) |  
 ---|---  
-[mate-settings-daemon](https://github.com/mate-desktop/mate-settings-daemon
-"https://github.com/mate-desktop/mate-settings-daemon") |  
+[mate-settings-daemon](https://github.com/mate-desktop/mate-settings-daemon) |  
   
 ## Links
 
-  * [[RFC] gstreamer backend support for gstreamer-1.0](https://github.com/mate-desktop/mate-media/issues/9 "https://github.com/mate-desktop/mate-media/issues/9")
+  * [[RFC] gstreamer backend support for gstreamer-1.0](https://github.com/mate-desktop/mate-media/issues/9)
 
   * <http://cgit.freedesktop.org/gstreamer/gstreamer/tree/docs/random/porting-to-1.0.txt>
 
