@@ -22,7 +22,7 @@
 
   * gtk-doc-tools
 
-  * See [this](https://github.com/mate-desktop/debian-packages/blob/master/mate-common/debian/control "https://github.com/mate-desktop/debian-packages/blob/master/mate-common/debian/control") control file for more info.
+  * See [this](https://github.com/mate-desktop/debian-packages/blob/master/mate-common/debian/control) control file for more info.
 
 **_Archlinux_ **
 
@@ -30,13 +30,10 @@
 
 ## Building
 
-[build-mate-common.sh](/_export/code/mate-common?codeblock=0 "Download
-Snippet")
+`build-mate-common.sh`
 
-    
-    
-    
-     #!/bin/sh
+```bash
+    #!/bin/sh
     # Define version
     release="1.1"
     version="1.1.0"
@@ -53,4 +50,4 @@ Snippet")
     make
     # Install
     sudo make install
-
+```

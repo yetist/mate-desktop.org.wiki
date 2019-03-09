@@ -6,12 +6,9 @@
 
 ## Building
 
-[build-mate-backgrounds.sh](/_export/code/mate-backgrounds?codeblock=0
-"Download Snippet")
+`build-mate-backgrounds.sh`
 
-    
-    
-    
+```bash
     #!/bin/sh
     # Define version
     release="1.1"
@@ -29,12 +26,13 @@
     make
     # Install
     sudo make install
+```
 
 ## How change wallpaper from terminal ?
 
     
     
-     gsettings set org.mate.background picture-filename '/path/to/file.jpg' 
+     gsettings set org.mate.background picture-filename '/path/to/file.jpg'
 
 ## Where is wallpaper ?
 
@@ -59,7 +57,7 @@ properties/file.xml
 Example:
 
     
-    
+```
     <?xml version="1.0" encoding="UTF-8"?>
     <!DOCTYPE wallpapers SYSTEM "mate-wp-list.dtd">
     <wallpapers>
@@ -70,6 +68,7 @@ Example:
             <artist>Revoluz</artist>
         </wallpaper>
     </wallpapers>
+```
 
 This file is needed for read wallpapers from paths.  
   
@@ -77,8 +76,7 @@ This file is needed for read wallpapers from paths.
 This example maybe is not good, but I don 't have kde tutorial.  
 Path: /usr/share/wallpapers/
 
-    
-    
+```
     # tree wallpaper-theme-uplos-bluepoint
     wallpaper-theme-uplos-bluepoint
     ├── contents
@@ -92,9 +90,10 @@ Path: /usr/share/wallpapers/
     │   │   └── 800x600.jpg
     │   └── screenshot.jpg
     └── metadata.desktop
-    
-    
+
+
     2 directories, 12 files
+```
 
   
 **Xfce4**  
