@@ -29,7 +29,7 @@
 
 #### Enable debug log
 
-Caja has a debug logging infrastructure that come from Nautilus1). If Caja
+Caja has a debug logging infrastructure that come from [Nautilus](https://live.gnome.org/Nautilus/Development/Bugs). If Caja
 crashes, it will write a `~/caja-debug-log.txt` file which you can attach to a
 bug report. This file contains a log of your last actions, and additional
 information which may be useful to debug the problem. You can also send a
@@ -122,5 +122,3 @@ this line multiple time for every partition you want to hide.
 
 On the next reboot the variable will be set and the partition ignored by
 Udisks2 and therefore not shown in `Devices`
-
-1) <https://live.gnome.org/Nautilus/Development/Bugs>
