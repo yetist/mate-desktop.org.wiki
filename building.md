@@ -59,7 +59,7 @@ To build the extras you will also need:
 
 Building order is quite tedious. _Check requirements!_
 
-_TODO_ : complete list, for now see [MATE 1.6 build order](./building:1.6)
+_TODO_ : complete list, for now see [MATE 1.6 build order](./building-1.6)
 
 [Build Mate 1.8 on Debian](./build_mate_1.8_on_debian)
 
