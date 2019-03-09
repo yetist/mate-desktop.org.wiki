@@ -8,22 +8,17 @@ Various projects I'm currently involved in: <http://github.com/jasmineaura>
 A lot of my work remains unpublished, but here are some, various published
 works (off the top of my head):
 
-Some fun on Linux-PHC: [http://linux-
-phc.org/forum/viewtopic.php?f=10&t=111](http://linux-
-phc.org/forum/viewtopic.php?f=10&t=111 "http://linux-
-phc.org/forum/viewtopic.php?f=10&t=111")
+Some fun on Linux-PHC: http://linux-phc.org/forum/viewtopic.php?f=10&t=111
 
-_PSS package calculator (in javascript) for AMD K8 Processors:
+PSS package calculator (in javascript) for AMD K8 Processors:
 <http://jas.gemnetworks.com/DSDT_PSS/calc.html>
 
 Some BIOS/DSDT/SSDT and Hardware modding fun:
 
-<http://www.bios-mods.com/forum/Thread-Everex-XT5000T-mod-PSS-Package-
-Calculator-Generator-for-AMD-K8-Processors?page=2>
+<http://www.bios-mods.com/forum/Thread-Everex-XT5000T-mod-PSS-Package-Calculator-Generator-for-AMD-K8-Processors?page=2>
 
 ProxyRevealer phpBB MOD (currently dormant):
-[https://www.phpbb.com/community/viewtopic.php?f=70&t=1174765](https://www.phpbb.com/community/viewtopic.php?f=70&t=1174765
-"https://www.phpbb.com/community/viewtopic.php?f=70&t=1174765")
+https://www.phpbb.com/community/viewtopic.php?f=70&t=1174765
 
 (also did a lot of work on phpBB 3.x, and AutoMOD)
 

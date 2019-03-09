@@ -6,7 +6,7 @@
 
   * Bug hunter at MATE Desktop
 
-  * [ marques.so](http://marques.so "http://marques.so")
+  * [ marques.so](http://marques.so)
 
   * [ openSUSE MATE Portal](http://en.opensuse.org/Portal:MATE "http://en.opensuse.org/Portal:MATE")
 
