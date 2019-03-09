@@ -2,52 +2,52 @@
 
 ## Getting started
 
-  * [Introduction to MATE](/docs:intro "docs:intro")
+  * [Introduction to MATE](docs-intro)
 
 ## Applications
 
-  * [File manager (caja)](/docs:caja "docs:caja")
+  * [File manager (caja)](docs-caja)
 
-  * [Panels (mate-panel)](/docs:mate-panel "docs:mate-panel")
+  * [Panels (mate-panel)](docs-mate-panel)
 
-  * [Window manager (marco)](/docs:marco "docs:marco")
+  * [Window manager (marco)](docs-marco)
 
-  * [Image viewer (eom)](/docs:eom "docs:eom")
+  * [Image viewer (eom)](docs-eom)
 
-  * [Terminal emulator (mate-terminal)](/docs:mate-terminal "docs:mate-terminal")
+  * [Terminal emulator (mate-terminal)](docs-mate-terminal)
 
-  * [Bluetooth (mate-bluetooth)](/docs:mate-bluetooth "docs:mate-bluetooth")
+  * [Bluetooth (mate-bluetooth)](docs-mate-bluetooth)
 
-  * [Configuration system (mate-conf)](/docs:mate-conf "docs:mate-conf")
+  * [Configuration system (mate-conf)](docs-mate-conf)
 
-  * [Configuration system (GSetting/dconf)](/docs:gsettings "docs:gsettings")
+  * [Configuration system (GSetting/dconf)](docs-gsettings)
 
-  * [Configuration editor (mate-conf-editor)](/docs:mate-conf-editor "docs:mate-conf-editor")
+  * [Configuration editor (mate-conf-editor)](docs-mate-conf-editor)
 
-  * [Menu editor (mozo)](/docs:mozo "docs:mozo")
+  * [Menu editor (mozo)](docs-mozo)
 
 ## Applets
 
-  * [Sensors applet](/docs:mate-sensors-applet "docs:mate-sensors-applet")
+  * [Sensors applet](docs-mate-sensors-applet)
 
-  * [Netspeed applet](/docs:mate-netspeed "docs:mate-netspeed")
+  * [Netspeed applet](docs-mate-netspeed)
 
-  * [CPU Frequency applet](/docs:mate-cpufreq-applet "docs:mate-cpufreq-applet")
+  * [CPU Frequency applet](docs-mate-cpufreq-applet)
 
-  * [Weather applet](/docs:mate-weather "docs:mate-weather")
+  * [Weather applet](docs-mate-weather)
 
-  * [Trash applet](/docs:trashapplet "docs:trashapplet")
+  * [Trash applet](docs-trashapplet)
 
 ## Development
 
-  * [Panel and applets](/docs:devel:mate-panel "docs:devel:mate-panel")
+  * [Panel and applets](docs-devel-mate-panel)
 
-  * [ Mate Documentation Team](/dev-doc:doc-team-guide "dev-doc:doc-team-guide")
+  * [ Mate Documentation Team](dev-doc-doc-team-guide)
 
-  * [ Desktop Guide](/docs:devel:desktop "docs:devel:desktop")
+  * [ Desktop Guide](docs-devel-desktop)
 
-  * [ Wallpapers](http://wiki.mate-desktop.org/mate-backgrounds "http://wiki.mate-desktop.org/mate-backgrounds")
+  * [ Wallpapers](http://wiki.mate-desktop.org/mate-backgrounds)
 
 ## Notifications
 
-  * [Battery](/docs:notifications "docs:notifications")
+  * [Battery](docs-notifications)
