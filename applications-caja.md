@@ -1,11 +1,6 @@
 # Caja
 
-**Caja** is the MATE file manager, based on
-[Nautilus](http://live.gnome.org/Nautilus "http://live.gnome.org/Nautilus")
-2.32.
-
-[![](/_media/icons:system-file-manager.png)](/_detail/icons:system-file-
-manager.png?id=applications%3Acaja "icons:system-file-manager.png")
+**Caja** is the MATE file manager, based on [Nautilus](http://live.gnome.org/Nautilus "http://live.gnome.org/Nautilus") 2.32.
 
   * [Report a bug](https://github.com/mate-desktop/mate-file-manager/issues "https://github.com/mate-desktop/mate-file-manager/issues")
 
@@ -27,10 +22,10 @@ manager.png?id=applications%3Acaja "icons:system-file-manager.png")
 
 #### Caja and gdb
 
-    
-    
-     ps aux | grep caja
+```
+    ps aux | grep caja
     gdb caja <caja pid>
+```
 
 #### Enable debug log
 
@@ -43,17 +38,17 @@ SIGUSR1 to Caja to cause it to write the debug log to disk immediately.
 A developer may ask you to set up a `~/caja-debug-log.conf` file with this
 format:
 
-    
-    
+```
     [debug log]
     max lines = 1000
     enable domains = <list of log domains separated by ";">
+```
 
 The available log domains are these:
 
   * **async** \- to debug asynchronous notifications
 
-  * **GLog** \- only used to get g_debug() messages included in the log; they are excluded by default. Other GLog output is included as it usually consists of important messages. 
+  * **GLog** \- only used to get g_debug() messages included in the log; they are excluded by default. Other GLog output is included as it usually consists of important messages.
 
 ### Caja internals
 
@@ -61,9 +56,8 @@ This section is a fork of [Nautilus development
 page](http://live.gnome.org/Nautilus/Development/Nautilus
 "http://live.gnome.org/Nautilus/Development/Nautilus").
 
-    
-    
-     |-- ChangeLog                      # what happend (also see svn log)
+```
+    |-- ChangeLog                      # what happend (also see svn log)
     |-- INSTALL                        # installation instructions
     |-- MAINTAINERS                    # the people working on Caja
     |-- docs
@@ -82,6 +76,7 @@ page](http://live.gnome.org/Nautilus/Development/Nautilus
     |       |-- fm-list-view.c         # list view
     |       |-- fm-properties-window.c # file properties dialog
     |-- test                           # tests
+```
 
 ## Tips
 
@@ -90,9 +85,9 @@ page](http://live.gnome.org/Nautilus/Development/Nautilus
 Caja requires `gvfs-backends` to open the “Network” folder and explore samba
 share.
 
-    
-    
+```
     apt-get install gvfs-backends
+```
 
 ### Hiding partition in Caja ''Devices''.
 
@@ -112,17 +107,15 @@ partition. The value is `UDISKS_IGNORE`.
 
 Create the following file in `/etc/udev/rules.d/`.
 
-[hide-partitions.rules](/_export/code/applications:caja?codeblock=4 "Download
-Snippet")
+hide-partitions.rules
 
-    
-    
-    
+```
     ACTION!="add|change", GOTO="hide_partition_end"
     SUBSYSTEM!="block", GOTO="hide_partition_end"
     KERNEL=="loop*|ram*", GOTO="hide_partition_end"
     KERNEL=="sdXX", ENV{UDISKS_IGNORE}="True"
     LABEL="hide_partition_end
+```
 
 Where it says 'sdXX' put your device that has the partiton. You can repeat
 this line multiple time for every partition you want to hide.

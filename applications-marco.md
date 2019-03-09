@@ -1,11 +1,8 @@
 # Marco
 
 **Marco** is the MATE window manager, based on
-[Metacity](http://live.gnome.org/Metacity "http://live.gnome.org/Metacity")
-2.32.
+[Metacity](http://live.gnome.org/Metacity "http://live.gnome.org/Metacity") 2.32.
 
-[![](/_media/icons:marco.png)](/_detail/icons:marco.png?id=applications%3Amarco
-"icons:marco.png")
 
   * [Report a bug](https://github.com/mate-desktop/marco/issues/ "https://github.com/mate-desktop/marco/issues/")
 
@@ -19,9 +16,9 @@ triggered on older hardware.
 To stop Marco from using reduced-resources mode, run the following command in
 a terminal:
 
-    
-    
+```
     gsettings set org.mate.Marco.general reduced-resources false
+```
 
 Alternatively, the same setting can be set using dconf-editor, under org  >
 mate > Marco > general.
