@@ -124,7 +124,7 @@ using mateapplet and pygtk.
     # http://git.gnome.org/browse/pygobject/tree/pygi-convert.sh
      
     if [ -n "$1" ]; then
-        FILES_TO_CONVERT="[[email protected]](/cdn-cgi/l/email-protection)"
+        FILES_TO_CONVERT="$@"
     else
         FILES_TO_CONVERT="$(find . -name '*.py')"
     fi
