@@ -2,7 +2,7 @@
 
 This script automates the task of building and installing the components of
 Mate desktop in the correct order. If there are packages available for you
-distro ( [Install](/download "download") ) you should probably use those
+distro ( [Install](./download) ) you should probably use those
 instead.
 
 To use this first download the Mate-Desktop-Environment files,
@@ -19,29 +19,26 @@ and then run the base-clone (and optionally extra-clone) scripts.
     $ ./extra-clone.sh
 
 Make sure you have all the development packages listed on the
-[Building](/building "building") page. Then save this script into the mate
+[Building](./building "building") page. Then save this script into the mate
 folder as base-build.sh. and run
 
-    
-    
+```bash
     $ ./base-build.sh
     $ ./base-build.sh extra
+```
 
 This will install Mate into /usr/local. There are some variables near the top
 of the script that can be adjusted. To get Mate to show in you display manager
 you may need to run.
 
-    
-    
+```
     sudo ln -s /usr/local/share/xsessions/mate.desktop /usr/share/xsessions/
+```
 
-[build-script.sh](/_export/code/buildscript?codeblock=4 "Download Snippet")
-
-    
-    
-    
+```bash
+    #cat build-script.sh
     #!/bin/bash -e
-    # Copyright © 2011 Sam Tygier <[[email protected]](/cdn-cgi/l/email-protection)>
+    # Copyright © 2011 Sam Tygier <[[email protected]](./cdn-cgi/l/email-protection)>
     #
     # This program is free software; you can redistribute it and/or modify it
     # under the terms of the GNU Lesser General Public License as published by the
@@ -56,7 +53,7 @@ you may need to run.
     # You should have received a copy of the GNU Lesser General Public License along
     # with this program; if not, write to the Free Software Foundation, Inc.,
     # 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
-     
+
     # Assuming that you have downloaded all the repositories with ./base-clone
     # Then build them with
     #	./base-build
@@ -65,15 +62,15 @@ you may need to run.
     # Build a specific module
     #	./base-build libmate
     # Force a clean build
-    #	./base-build clean	
+    #	./base-build clean
     #	./base-build clean extra
     #	./base-build clean libmate
     # Uninstall
     #	./base-build uninstall
     #	./base-build uninstall extra
     #	./base-build uninstall libmate
-     
-     
+
+
     listofpackages=(
     	mate-common
     	mate-doc-utils
@@ -105,7 +102,7 @@ you may need to run.
     	mate-panel
     	mate-session-manager
     )
-     
+
     # some packages are commented out, as I am having trouble building them
     listofpackagesextra=(
     	mate-applets
@@ -124,24 +121,24 @@ you may need to run.
     	mate-text-editor
     	mate-themes
     )
-     
+
     log="`pwd`/build_log.txt"
     sublog="buildlog.txt"
     config_opts="--prefix=/usr/local --sysconfdir=/etc --localstatedir=/var --disable-static"
     make_opts="-j`cat /proc/cpuinfo | grep processor | wc -l`"
-     
+
     export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig/:/usr/local/share/pkgconfig/
     export ACLOCAL_FLAGS="-I /usr/local/share/aclocal/"
     export PYTHONPATH=${PYTHONPATH}:/usr/local/lib/python2.7/site-packages/
     export XDG_DATA_DIRS=/usr/local/share
     export CFLAGS="-march=native"
-     
-     
+
+
     clean=false
     uninstall=false
-     
+
     for arg in $@
-    do  
+    do
     	case "$arg" in
     		clean)
     			clean=true  ;;
@@ -153,7 +150,7 @@ you may need to run.
     			listofpackages=( ${arg} ) ;;
     	esac
     done
-     
+
     fail() {
     	name=$1
     	action=$2
@@ -238,3 +235,4 @@ you may need to run.
     done
      
     echo "build done" `date` | tee -a $log
+```

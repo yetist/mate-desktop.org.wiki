@@ -45,139 +45,136 @@ To build the extras you will also need:
 
 ### For Ubuntu 14.04.x
 
-    
-    
-    libpoppler-glib-dev libgtop2-dev libvte-dev libenchant-dev libgtkmm-2.4-dev libisocodes-dev libgtksourceview2.0-dev gtk2-engines libjpeg-dev 
+```
+    libpoppler-glib-dev libgtop2-dev libvte-dev libenchant-dev libgtkmm-2.4-dev libisocodes-dev libgtksourceview2.0-dev gtk2-engines libjpeg-dev
+```
 
 ### For some systems
 
-    
-    
+```
     poppler-glib-devel libgtop2-devel gtkmm24-devel vte-devel enchant-devel iso-codes-devel gtksourceview2-devel gtk2-engines-devel
+```
 
 ## Building order
 
 Building order is quite tedious. _Check requirements!_
 
-_TODO_ : complete list, for now see [MATE 1.6 build order](/building:1.6
-"building:1.6")
+_TODO_ : complete list, for now see [MATE 1.6 build order](./building:1.6)
 
-[Build Mate 1.8 on Debian](/build_mate_1.8_on_debian
-"build_mate_1.8_on_debian")
+[Build Mate 1.8 on Debian](./build_mate_1.8_on_debian)
 
 #### Updated Build instructions for 1.12
 
 ### Base
 
-  * [mate-common](/mate-common "mate-common")
+  * [mate-common](./mate-common)
 
-  * [mate-desktop](/mate-desktop "mate-desktop")
+  * [mate-desktop](./mate-desktop)
 
-  * [libmatekbd](/libmatekbd "libmatekbd")
+  * [libmatekbd](./libmatekbd)
 
-  * [libmatewnck](/libmatewnck "libmatewnck")
+  * [libmatewnck](./libmatewnck)
 
-  * [libmateweather](/libmateweather "libmateweather")
+  * [libmateweather](./libmateweather)
 
-  * [mate-icon-theme](/mate-icon-theme "mate-icon-theme")
+  * [mate-icon-theme](./mate-icon-theme)
 
-  * [caja](/caja "caja")
+  * [caja](./caja "caja")
 
-  * [marco](/marco "marco")
+  * [marco](./marco "marco")
 
-  * [mate-settings-daemon](/mate-settings-daemon "mate-settings-daemon")
+  * [mate-settings-daemon](./mate-settings-daemon)
 
-  * [mate-session-manager](/mate-session-manager "mate-session-manager")
+  * [mate-session-manager](./mate-session-manager)
 
-  * [mate-menus](/mate-menus "mate-menus")
+  * [mate-menus](./mate-menus)
 
-  * [mate-panel](/mate-panel "mate-panel")
+  * [mate-panel](./mate-panel)
 
-  * [mate-control-center](/mate-control-center "mate-control-center")
+  * [mate-control-center](./mate-control-center)
 
 ### Extras
 
-  * [mate-notification-daemon](/mate-notification-daemon "mate-notification-daemon")
+  * [mate-notification-daemon](./mate-notification-daemon)
 
-  * [mate-backgrounds](/mate-backgrounds "mate-backgrounds")
+  * [mate-backgrounds](./mate-backgrounds)
 
-  * [mate-themes](/mate-themes "mate-themes")
+  * [mate-themes](./mate-themes)
 
-  * [mate-notification-daemon](/mate-notification-daemon "mate-notification-daemon")
+  * [mate-notification-daemon](./mate-notification-daemon)
 
-  * [mate-polkit](/mate-polkit "mate-polkit")
+  * [mate-polkit](./mate-polkit)
 
-  * [mate-text-editor](/mate-text-editor "mate-text-editor") (pluma)
+  * [mate-text-editor](./mate-text-editor) (pluma)
 
-  * [mate-terminal](/mate-terminal "mate-terminal")
+  * [mate-terminal](./mate-terminal)
 
-  * [mate-screensaver](/mate-screensaver "mate-screensaver")
+  * [mate-screensaver](./mate-screensaver)
 
-  * [mate-calc](/mate-calc "mate-calc")
+  * [mate-calc](./mate-calc)
 
-  * [mate-conf-editor](/mate-conf-editor "mate-conf-editor")
+  * [mate-conf-editor](./mate-conf-editor)
 
-  * [mate-utils](/mate-utils "mate-utils")
+  * [mate-utils](./mate-utils)
 
-  * [mate-system-tools](/mate-system-tools "mate-system-tools")
+  * [mate-system-tools](./mate-system-tools "mate-system-tools")
 
-  * [mate-system-monitor](/mate-system-monitor "mate-system-monitor")
+  * [mate-system-monitor](./mate-system-monitor "mate-system-monitor")
 
-  * [mate-image-viewer](/mate-image-viewer "mate-image-viewer")
+  * [mate-image-viewer](./mate-image-viewer "mate-image-viewer")
 
-  * [mate-file-archiver](/mate-file-archiver "mate-file-archiver") (engrampa)
+  * [mate-file-archiver](./mate-file-archiver "mate-file-archiver") (engrampa)
 
-  * [mate-document-viewer](/mate-document-viewer "mate-document-viewer") (atril)
+  * [mate-document-viewer](./mate-document-viewer "mate-document-viewer") (atril)
 
-  * [mate-file-manager-sendto](/mate-file-manager-sendto "mate-file-manager-sendto") (nautilus sendto)
+  * [mate-file-manager-sendto](./mate-file-manager-sendto "mate-file-manager-sendto") (nautilus sendto)
 
-  * [mate-file-manager-gksu](/mate-file-manager-gksu "mate-file-manager-gksu")
+  * [mate-file-manager-gksu](./mate-file-manager-gksu "mate-file-manager-gksu")
 
-  * [mate-bluetooth](/mate-bluetooth "mate-bluetooth")
+  * [mate-bluetooth](./mate-bluetooth "mate-bluetooth")
 
-  * [mate-user-share](/mate-user-share "mate-user-share")
+  * [mate-user-share](./mate-user-share "mate-user-share")
 
-  * [mate-media](/mate-media "mate-media")
+  * [mate-media](./mate-media "mate-media")
 
-  * [mate-power-manager](/mate-power-manager "mate-power-manager")
+  * [mate-power-manager](./mate-power-manager "mate-power-manager")
 
-  * [python-corba](/python-corba "python-corba") (ex pyorbit)
+  * [python-corba](./python-corba "python-corba") (ex pyorbit)
 
-  * [python-mate](/python-mate "python-mate")
+  * [python-mate](./python-mate "python-mate")
 
-  * [python-mate-desktop](/python-mate-desktop "python-mate-desktop")
+  * [python-mate-desktop](./python-mate-desktop "python-mate-desktop")
 
-  * [python-caja](/python-caja "python-caja") (ex python-nautilus)
+  * [python-caja](./python-caja "python-caja") (ex python-nautilus)
 
-  * [mate-menu-editor](/mate-menu-editor "mate-menu-editor")
+  * [mate-menu-editor](./mate-menu-editor "mate-menu-editor")
 
-  * [mate-file-manager-open-terminal](/mate-file-manager-open-terminal "mate-file-manager-open-terminal") (nautilus open terminal)
+  * [mate-file-manager-open-terminal](./mate-file-manager-open-terminal "mate-file-manager-open-terminal") (nautilus open terminal)
 
-  * [mate-file-manager-image-converter](/mate-file-manager-image-converter "mate-file-manager-image-converter")
+  * [mate-file-manager-image-converter](./mate-file-manager-image-converter "mate-file-manager-image-converter")
 
-  * [ffmpegthumbnailer-caja](/ffmpegthumbnailer-caja "ffmpegthumbnailer-caja")
+  * [ffmpegthumbnailer-caja](./ffmpegthumbnailer-caja "ffmpegthumbnailer-caja")
 
-  * [mate-applets](/mate-applets "mate-applets") (extra panel applets)
+  * [mate-applets](./mate-applets "mate-applets") (extra panel applets)
 
-  * [mate-sensors-applet](/mate-sensors-applet "mate-sensors-applet")
+  * [mate-sensors-applet](./mate-sensors-applet "mate-sensors-applet")
 
-  * [mate-netspeed](/mate-netspeed "mate-netspeed")
+  * [mate-netspeed](./mate-netspeed "mate-netspeed")
 
-  * [mate-icon-theme-faenza](/mate-icon-theme-faenza "mate-icon-theme-faenza")
+  * [mate-icon-theme-faenza](./mate-icon-theme-faenza "mate-icon-theme-faenza")
 
-  * [mate-indicator-applet](/mate-indicator-applet "mate-indicator-applet")
+  * [mate-indicator-applet](./mate-indicator-applet "mate-indicator-applet")
 
-  * [caja-dropbox](/caja-dropbox "caja-dropbox")
+  * [caja-dropbox](./caja-dropbox "caja-dropbox")
 
 ## HAX!
 
 I have made this shell script to build and install in one command. _IT 'S NOT
 RECOMMENDED._
 
-    
-    
+```bash
     #!/bin/sh
-     
+
     build_func() {
         ./configure \
             --prefix=/usr \
@@ -185,10 +182,11 @@ RECOMMENDED._
             --localstatedir=/var \
             --disable-static || return 1
         make || return 1
-        su -c"make install" 
+        su -c"make install"
     }
-     
+
     build_func
+```
 
 Edit ./configure if you want. You can prevent GNOME conflicts by adding
 ”./configure –prefix=/usr/local” Save as ”/usr/bin/build” Don't forget the
@@ -196,7 +194,7 @@ Edit ./configure if you want. You can prevent GNOME conflicts by adding
 
 Now, you can run “build” to install quickly.
 
-Get [Mate sources here](/download "download").
+Get [Mate sources here](./download).
 
 ## Moar HAX!
 
@@ -294,4 +292,4 @@ uninstall with “make uninstall” as root user where you did the “make insta
 
 ## Build Script
 
-You may find this [Build Script](/buildscript "buildscript") useful.
+You may find this [Build Script](./buildscript) useful.

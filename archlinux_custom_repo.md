@@ -1,9 +1,8 @@
 # Arch Linux Package Repository
 
-MATE is supported on i686 and x84_64 [Arch Linux](http://www.archlinux.org
-"http://www.archlinux.org") and on armv6h (Raspberry Pi) and armv7h for [Arch
-Linux ARM](http://archlinuxarm.org/ "http://archlinuxarm.org/"). If you
-encounter any issues please raise an issue.
+MATE is supported on i686 and x84_64 [Arch Linux](http://www.archlinux.org)
+and on armv6h (Raspberry Pi) and armv7h for [Arch Linux ARM](http://archlinuxarm.org/).
+If you encounter any issues please raise an issue.
 
   * <https://github.com/mate-desktop>
 
@@ -20,15 +19,15 @@ of the following:
 
 To install the base MATE components simply install the **mate** group.
 
-    
-    
+```bash
     pacman  -Syy mate
+```
 
 To install all of MATE install the **mate** and **mate-extra** groups.
 
-    
-    
+```bash
     pacman  -Syy mate mate-extra
+```
 
 ### Additional MATE packages
 
@@ -66,7 +65,7 @@ mate-extra groups.
 The following is also available via the AUR and integrates with MATE but the
 package is not maintained by the MATE team.
 
-  * [mintmenu](http://aur.archlinux.org/packages/mintmenu/ "http://aur.archlinux.org/packages/mintmenu/") \- Linux Mint Menu for MATE.
+  * [mintmenu](http://aur.archlinux.org/packages/mintmenu/) \- Linux Mint Menu for MATE.
 
 You can install the packages above individually.
 
@@ -74,14 +73,13 @@ You can install the packages above individually.
 
 Do the upgrade:
 
-    
-    
+```bash
     pacman -Syu
+```
 
 Agree to all the package replacements, it should look something like this.
 
-    
-    
+```
     :: Starting full system upgrade...
     :: Replace mate-document-viewer with community/atril? [Y/n] y
     :: Replace mate-file-archiver with community/engrampa? [Y/n] y
@@ -95,13 +93,14 @@ Agree to all the package replacements, it should look something like this.
     :: Replace mate-menu-editor with community/mozo? [Y/n] y
     :: Replace mate-text-editor with community/pluma? [Y/n] y
     :: Replace mate-window-manager with community/marco? [Y/n] y
+```
 
 When the MATE 1.8 upgrade is complete there are a few packages you can remove
 because some of the MATE 1.6 libraries are not required by MATE 1.8.
 
-    
-    
+```
     pacman  -Rs libmatekeyring libmatewnck mate-character-map mate-keyring
+```
 
 ## Upgrading from 1.4 to 1.6
 
@@ -115,15 +114,15 @@ old MATE 1.4 libraries that are not required by MATE 1.6, this can also
 improve the start-up time of MATE. **NOTE!** It is your responsibility to
 ensure that packages are not removed that might be required elsewhere.
 
-    
-    
+```
     pacman  -R ffmpegthumbnailer-caja libmate libmatecanvas libmatecomponent libmatecomponentui libmatenotify libmateui mate-conf mate-conf-editor mate-corba mate-mime-data mate-vfs python-corba python-mate python-mate-desktop
+```
 
 You can also use:
 
-    
-    
+```
     pacman -R $(pacman -Qtdq)
+```
 
 to remove any orphaned packages. Packages which are not orphaned are probably
 still required.
@@ -139,11 +138,11 @@ MATE can be started via a display manager or manually.
 
 The recommended display manager for MATE on Arch Linux in `lightdm`
 
-    
-    
+```
     pacman  -Syy lightdm-gtk3-greeter accountsservice
     systemctl enable lightdm
     systemctl enable accounts-daemon
+```
 
 Reboot and lightdm should be displayed. Select MATE from the available
 sessions and login.
@@ -160,15 +159,15 @@ First install **orca** and **espeak** (Screen reader for individuals who are
 blind or visually impaired) and **onboard** (On-screen keyboard useful for
 mobility impaired users)
 
-    
-    
+```
     pacman  -Syy orca espeak onboard
+```
 
 Now create `/etc/profile.d/gtk-accessibility.sh` and add the following to it.
 
-    
-    
+```
     export GTK_MODULES=gail:atk-bridge
+```
 
 Reboot to make the change take affect and you can configure the accessibility
 applications via `System → Preferences → Assistive Technologies`.
@@ -180,9 +179,8 @@ It is recommended that you use Network Manager for managing networks in MATE.
 ## Bluetooth
 
 Bluetooth support for MATE 1.8 is [pending the completion of a new version of
-Blueman](http://mate-desktop.org/blog/2014-03-11-mate-desktop-singing-the-
-bluez/ "http://mate-desktop.org/blog/2014-03-11-mate-desktop-singing-the-
-bluez/"). Details will be added here shortly. There are some experimental
+Blueman](http://mate-desktop.org/blog/2014-03-11-mate-desktop-singing-the-bluez/").
+Details will be added here shortly. There are some experimental
 Bluetooth utilities for MATE in the AUR:
 
   * [blueman-bluez5-git](http://aur.archlinux.org/packages/blueman-bluez5-git/ "http://aur.archlinux.org/packages/blueman-bluez5-git/") \- A GTK+ Bluetooth Manager. **MATE will adopt as the official Bluetooth utility in the future but it is under actively development and not everything works right now.**
@@ -191,12 +189,11 @@ Bluetooth utilities for MATE in the AUR:
 
 ## PulseAudio and GStreamer
 
-MATE supports two audio backends, [PulseAudio](http://www.pulseaudio.org
-"http://www.pulseaudio.org") and [GStreamer](http://www.gstreamer.net
-"http://www.gstreamer.net"). By default, the PulseAudio backend is installed
-but if you want to switch to the GStreamer backend, do the following:
+MATE supports two audio backends, [PulseAudio](http://www.pulseaudio.org)
+and [GStreamer](http://www.gstreamer.net).
+By default, the PulseAudio backend is installed but if you want to
+switch to the GStreamer backend, do the following:
 
-    
     
     pacman  -S mate-settings-daemon-gstreamer mate-media-gstreamer
 
@@ -271,9 +268,9 @@ Hide trash icon:
 
 Hide mounted volumes:
 
-    
-    
+```
     dconf write /org/mate/caja/desktop/volumes-visible false
+```
 
 Replace `false` with `true` for the icons to reappear.
 
@@ -289,43 +286,42 @@ development branch. The GTK2 builds are recommended as the GTK3 are considered
 experimental.
 
 **WARNING!** \- If you have previsouly enabled the old `[mate-unstable-gtk3]`
-repository available from <http://pkgbuild.com/~flexiondotorg/mate-unstable-
-gtk3/1.9/> then **STOP HERE!**
+repository available from <http://pkgbuild.com/~flexiondotorg/mate-unstable-gtk3/1.9/> then **STOP HERE!**
 
-  * The new `[mate-unstable-dual]` is not compatible with `[mate-unstable-gtk3]` and I have no intention of explaining how to migrate, sorry ![:-\(](/lib/images/smileys/icon_sad.gif)
+  * The new `[mate-unstable-dual]` is not compatible with `[mate-unstable-gtk3]` and I have no intention of explaining how to migrate, sorry ![:-\(](images/smileys/icon_sad.gif)
 
   * The new `[mate-unstable-dual]` is designed for use with the official Arch Linux repositories to upgrade from MATE 1.8.x.
 
 Add the following to `pacman.conf`, **it must be the first enabled repository
 in`pacman.conf`** so put it above `[testing]`.
 
-    
-    
-     [mate-unstable-dual]
+```
+    [mate-unstable-dual]
     SigLevel = Optional TrustAll
     Server = http://pkgbuild.com/~flexiondotorg/mate-unstable-dual/1.9/$arch
+```
 
 ## Upgrading MATE 1.8 to MATE 1.9 GTK2
 
 After adding the repository as described above, upgrade in the following way:
 
-    
-    
+```
     pacman -Syu
+```
 
 When prompted with the following, answer with `y`
 
-    
-    
+```
     :: Starting full system upgrade...
     :: Replace mate-media-pulseaudio with mate-unstable-dual/mate-media? [Y/n] y
     :: Replace mate-settings-daemon-pulseaudio with mate-unstable-dual/mate-settings-daemon? [Y/n] y
+```
 
 Remove `mate-dialogs` it is now obsolete.
 
-    
-    
+```
     pacman -Rs mate-dialogs
+```
 
 The MATE 1.9 GTK2 packages are provided in the `mate-unstable` and `mate-
 unstable-extra` groups.
@@ -338,17 +334,16 @@ segmentation faults.
 
 After adding the repository as described above, upgrade in the way:
 
-    
-    
+```
     pacman -Syy
     pacman -S mate-unstable-gtk3 mate-unstable-extra-gtk3
+```
 
 When prompted to `Enter a selection (default=all):` for `mate-unstable-gtk3`
 and `mate-unstable-extra-gtk3` press enter to select all. Then when prompted
 with the following, answer with `y` to everything.
 
-    
-    
+```
     :: caja-gtk3 and caja are in conflict. Remove caja? [y/N] y
     :: mate-desktop-gtk3 and mate-desktop are in conflict. Remove mate-desktop? [y/N] y
     :: marco-gtk3 and marco are in conflict. Remove marco? [y/N] y
@@ -381,23 +376,24 @@ with the following, answer with `y` to everything.
     :: mozo-gtk3 and mozo are in conflict. Remove mozo? [y/N] y
     :: pluma-gtk3 and pluma are in conflict. Remove pluma? [y/N] y
     :: galculator and galculator-gtk2 are in conflict. Remove galculator-gtk2? [y/N] y
-    
+```
+
     Remove ''mate-dialogs'' it is now obsolete.
-    
-    <code>
+
+```
     pacman -Rs mate-dialogs
+```
 
 It _might_ also be possible to remove the following packages from your system
 when you 've migrated to MATE 1.9.x GTK3. The following a GTK2 dependencies
 that are not required by the GTK3 build of MATE. Other applications you have
 installed might require them, so remove them with care.
 
-    
-    
-    pacman -Rs gtkmm gtksourceview2 libwnck pygtksourceview2 vte 
+```
+    pacman -Rs gtkmm gtksourceview2 libwnck pygtksourceview2 vte
+```
 
-The MATE 1.9 GTK3 packages are provided in the `mate-unstable-gtk3` and `mate-
-unstable-extra-gtk3` groups.
+The MATE 1.9 GTK3 packages are provided in the `mate-unstable-gtk3` and `mate-unstable-extra-gtk3` groups.
 
 # Other Wiki's
 

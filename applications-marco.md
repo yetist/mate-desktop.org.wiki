@@ -16,9 +16,8 @@ triggered on older hardware.
 To stop Marco from using reduced-resources mode, run the following command in
 a terminal:
 
-```
+```bash
     gsettings set org.mate.Marco.general reduced-resources false
 ```
 
-Alternatively, the same setting can be set using dconf-editor, under org  >
-mate > Marco > general.
+Alternatively, the same setting can be set using dconf-editor, under org  > mate > Marco > general.
