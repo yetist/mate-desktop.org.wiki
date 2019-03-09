@@ -7,14 +7,7 @@ on the freenode network.
 There are some prominent Linux distributions that include MATE in their
 official repositories:
 
-[![](./media/distros_big-archlinux.png)](http://www.archlinux.org/)  
-Arch Linux |  [![](./media/distros_big-debian.png)](http://www.debian.org/)  
-Debian |  [![](./media/distros_big-fedora.png)](http://www.fedoraproject.org/)  
-Fedora |  [![](./media/distros_big-gentoo.png)](http://www.gentoo.org/)  
-Gentoo |  [![](./media/distros_big-linux-mint.png)](http://www.linuxmint.com/)  
-Linux Mint |  [![](./media/distros_big-opensuse.png)](http://www.opensuse.org/)  
-openSUSE |  [![](./media/distros_big-ubuntu.png)](http://www.ubuntu.com/)  
-Ubuntu  
+[![](./media/distros_big-archlinux.png)](http://www.archlinux.org/) Arch Linux |  [![](./media/distros_big-debian.png)](http://www.debian.org/)  Debian |  [![](./media/distros_big-fedora.png)](http://www.fedoraproject.org/)  Fedora |  [![](./media/distros_big-gentoo.png)](http://www.gentoo.org/)  Gentoo |  [![](./media/distros_big-linux-mint.png)](http://www.linuxmint.com/)  Linux Mint |  [![](./media/distros_big-opensuse.png)](http://www.opensuse.org/)  openSUSE |  [![](./media/distros_big-ubuntu.png)](http://www.ubuntu.com/)  Ubuntu  
 ---|---|---|---|---|---|---  
   
 And also many others:
