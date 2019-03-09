@@ -16,7 +16,7 @@ Icon in MATE |  GNOME 2.32 |  MATE |  Translation to English |  Type
 ![](media/zip.png)| File Roller (file-roller)| [Engrampa (engrampa)](applications-engrampa)| clip together| File archive manager
 ![](media/mateconf.png)| GConf (gconftool-2, gconf-editor)| [MateConf (mateconftool-2, mateconf-editor)](applications-mateconf)|  | DE configuration system
 ![](media/text-editor.png)| Gedit (gedit)| [Pluma (pluma)](applications-pluma)| pen| Text editor
-![](media/marco.png)| Metacity (metacity)| [Marco (marco)](applications-marco.md)| framework, frame| Window manager
+![](media/marco.png)| Metacity (metacity)| [Marco (marco)](./applications-marco)| framework, frame| Window manager
 ![](media/system-file-manager.png)| Nautilus (nautilus)| [Caja (caja)](applications-caja)| box| File manager
 ![](media/applets-screenshooter.png)| Take Screenshot (gnome-screenshot)| [Take Screenshot (mate-screenshot)](applications-mate-screenshot)|  | Screen capture tool
 ![](media/terminal.png)| Terminal (gnome-terminal)| [Terminal (mate-terminal)](applications-mate-terminal)|  | Command-line interface shell
