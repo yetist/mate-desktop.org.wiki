@@ -5,11 +5,13 @@ MATE collection applications instead of Unity/GNOME ones.
 
   * 1\. Follow the steps to register the repositories
 
-  * 2\. Install packages (command to avoid dialogs): 
-    
-        sudo apt-get install --no-install-recommends mate-desktop-environment mate-desktop-environment-extra mate-archive-keyring caja-gksu caja-sendto mate-indicator-applet mate-media-gstreamer mate-icon-theme-faenza
+  * 2\. Install packages (command to avoid dialogs):
 
-  * 3\. Remove substituted packages: 
+```bash
+sudo apt-get install --no-install-recommends mate-desktop-environment mate-desktop-environment-extra mate-archive-keyring caja-gksu caja-sendto mate-indicator-applet mate-media-gstreamer mate-icon-theme-faenza
+```
+
+  * 3\. Remove substituted packages:
     
         sudo apt-get remove gcalctool gnome-screenshot gedit file-roller eog gnome-system-monitor gnome-system-log baobab gnome-terminal gnome-applets gnome-media gnome-power-manager gnome-screensaver
 

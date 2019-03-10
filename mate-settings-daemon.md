@@ -8,7 +8,7 @@
 
   * gtk+-2.0 >= 2.21.2
 
-  * [mate-conf](/mate-conf "mate-conf")
+  * [mate-conf](./mate-conf)
 
   * gmodule-2.0
 
@@ -18,12 +18,9 @@
 
 ## Building
 
-[build-mate-settings-daemon.sh](/_export/code/mate-settings-daemon?codeblock=0
-"Download Snippet")
+build-mate-settings-daemon.sh
 
-    
-    
-    
+```bash
     #!/bin/sh
     # Define version
     release="1.1"
@@ -42,4 +39,4 @@
     make
     # Install
     sudo make install
-
+```

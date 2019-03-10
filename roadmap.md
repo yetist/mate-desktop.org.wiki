@@ -69,9 +69,7 @@ the forum or the IRC chat to ask for new features.
 
 ### Release 1.20
 
-Released on February 7, 2018. Announcement [here](http://mate-
-desktop.org/blog/2018-02-07-mate-1-20-released/ "http://mate-
-desktop.org/blog/2018-02-07-mate-1-20-released/").
+Released on February 7, 2018. Announcement [here](http://mate-desktop.org/blog/2018-02-07-mate-1-20-released/).
 
   * ~~Bump minimum required GTK+3 version to 3.22~~
 
@@ -107,10 +105,8 @@ desktop.org/blog/2018-02-07-mate-1-20-released/").
 
 ### Release 1.18
 
-Released on March 13, 2017. Announcement [here](http://mate-
-desktop.org/blog/2017-03-13-mate-1-18-released/ "http://mate-
-desktop.org/blog/2017-03-13-mate-1-18-released/"). [Old status
-page](/status:1.18 "status:1.18").
+Released on March 13, 2017. Announcement [here](http://mate-desktop.org/blog/2017-03-13-mate-1-18-released/).
+[Old status page](./status-1.18).
 
   * ~~Migrate all remaining packages to GTK+3 and require version 3.14~~
 
@@ -130,10 +126,8 @@ page](/status:1.18 "status:1.18").
 
 ### Release 1.16
 
-Released on September 21, 2016. Announcement [here](http://mate-
-desktop.org/blog/2016-09-21-mate-1-16-released/ "http://mate-
-desktop.org/blog/2016-09-21-mate-1-16-released/"). [Old status
-page](/status:1.16 "status:1.16").
+Released on September 21, 2016. Announcement [here](http://mate-desktop.org/blog/2016-09-21-mate-1-16-released/).
+[Old status page](./status-1.16).
 
   * ~~engrampa: move to GTK+3 ([#140](https://github.com/mate-desktop/engrampa/pull/140 "https://github.com/mate-desktop/engrampa/pull/140"))~~
 
@@ -147,10 +141,8 @@ page](/status:1.16 "status:1.16").
 
 ### Release 1.14
 
-Released on April 8, 2016. Announcement [here](http://mate-
-desktop.org/blog/2016-04-08-mate-1-14-released/ "http://mate-
-desktop.org/blog/2016-04-08-mate-1-14-released/"). [Old status
-page](/status:1.14 "status:1.14").
+Released on April 8, 2016. Announcement [here](http://mate-desktop.org/blog/2016-04-08-mate-1-14-released/).
+[Old status page](./status-1.14).
 
   * ~~caja: allow managing each python extension separately ([#521](https://github.com/mate-desktop/caja/pull/521 "https://github.com/mate-desktop/caja/pull/521"), [python-caja #24](https://github.com/mate-desktop/python-caja/pull/24 "https://github.com/mate-desktop/python-caja/pull/24"))~~
 
@@ -178,10 +170,8 @@ page](/status:1.14 "status:1.14").
 
 ### Release 1.12
 
-Released on November 5, 2015. Announcement [here](http://mate-
-desktop.org/blog/2015-11-05-mate-1-12-released/ "http://mate-
-desktop.org/blog/2015-11-05-mate-1-12-released/"). [Old status
-page](/status:1.12 "status:1.12").
+Released on November 5, 2015. Announcement [here](http://mate-desktop.org/blog/2015-11-05-mate-1-12-released/).
+[Old status page](./status-1.12).
 
   * ~~atril: use distro-packaged MathJax library ([#158](https://github.com/mate-desktop/atril/issues/158 "https://github.com/mate-desktop/atril/issues/158"))~~
 
@@ -199,10 +189,8 @@ page](/status:1.12 "status:1.12").
 
 ### Release 1.10
 
-Released on June 11, 2015. Announcement [here](http://www.mate-
-desktop.org/blog/2015-06-11-mate-1-10-released/ "http://www.mate-
-desktop.org/blog/2015-06-11-mate-1-10-released/"). [Old status
-page](/status:1.10 "status:1.10").
+Released on June 11, 2015. Announcement [here](http://www.mate-desktop.org/blog/2015-06-11-mate-1-10-released/).
+[Old status page](./status-1.10).
 
   * ~~atril: Support ePub format ([#13](https://github.com/mate-desktop/mate-document-viewer/issues/13 "https://github.com/mate-desktop/mate-document-viewer/issues/13")) (GSOC 2014)~~
 
@@ -220,10 +208,8 @@ page](/status:1.10 "status:1.10").
 
 ### Release 1.8
 
-Released on March 4, 2014. Announcement [here](http://www.mate-
-desktop.org/blog/2014-03-04-mate-1-8-released/ "http://www.mate-
-desktop.org/blog/2014-03-04-mate-1-8-released/"). [Old status
-page](/status:1.8 "status:1.8").
+Released on March 4, 2014. Announcement [here](http://www.mate-desktop.org/blog/2014-03-04-mate-1-8-released/).
+[Old status page](./status-1.8).
 
   * ~~caja: Add option to use IEC units instead of SI units~~
 
@@ -267,10 +253,8 @@ page](/status:1.8 "status:1.8").
 
 ### Release 1.6
 
-Released on April 2, 2013. Announcement [here](http://mate-
-desktop.org/2013/04/02/mate-1-6-released/ "http://mate-
-desktop.org/2013/04/02/mate-1-6-released/"). [Old status page](/status:1.6
-"status:1.6").
+Released on April 2, 2013. Announcement [here](http://mate-desktop.org/2013/04/02/mate-1-6-released/).
+[Old status page](./status-1.6).
 
   * ~~Fix deprecations in core packages ([Deprecated code](/deprecated_code "deprecated_code"))~~
 
@@ -342,9 +326,7 @@ desktop.org/2013/04/02/mate-1-6-released/"). [Old status page](/status:1.6
 
 ### Release 1.4
 
-Released on July 30, 2012. Announcement [here](http://mate-
-desktop.org/2012/07/30/mate-1-4-released/ "http://mate-
-desktop.org/2012/07/30/mate-1-4-released/").
+Released on July 30, 2012. Announcement [here](http://mate-desktop.org/2012/07/30/mate-1-4-released/).
 
   * ~~Fix remaining applications in[Mate-Extra](https://github.com/mate-desktop/Mate-Extra "https://github.com/mate-desktop/Mate-Extra")~~
 

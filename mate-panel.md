@@ -20,17 +20,15 @@
 
   * dbus-glib-1
 
-  * [libmateweather](/libmateweather "libmateweather")
+  * [libmateweather](./libmateweather)
 
-  * [mate-desktop](/mate-desktop "mate-desktop")
+  * [mate-desktop](./mate-desktop)
 
 ## Building
 
-[build-mate-panel.sh](/_export/code/mate-panel?codeblock=0 "Download Snippet")
+build-mate-panel.sh
 
-    
-    
-    
+```bash
     #!/bin/sh
     # Define version
     release="1.1"
@@ -51,4 +49,4 @@
     make
     # Install
     sudo make install
-
+```

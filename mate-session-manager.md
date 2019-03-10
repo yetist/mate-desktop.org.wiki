@@ -16,12 +16,9 @@
 
 ## Building
 
-[build-mate-session-manager.sh](/_export/code/mate-session-manager?codeblock=0
-"Download Snippet")
+build-mate-session-manager.sh
 
-    
-    
-    
+```bash
     #!/bin/sh
     # Define version
     release="1.1"
@@ -40,4 +37,4 @@
     make
     # Install
     sudo make install
-
+```

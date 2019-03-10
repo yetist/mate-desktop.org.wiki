@@ -10,12 +10,9 @@
 
 ## Building
 
-[build-mate-polkit.sh](/_export/code/mate-polkit?codeblock=0 "Download
-Snippet")
+build-mate-polkit.sh
 
-    
-    
-    
+```bash
     #!/bin/sh
     # Define version
     release="1.1"
@@ -35,4 +32,4 @@ Snippet")
     make
     # Install
     sudo make install
-
+```

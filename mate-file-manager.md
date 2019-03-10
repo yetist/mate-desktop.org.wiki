@@ -2,7 +2,7 @@
 
 ## Package requirements
 
-  * [mate-desktop](/mate-desktop "mate-desktop")
+  * [mate-desktop](./mate-desktop)
 
   * intltool >= 0.35.0
 
@@ -26,29 +26,26 @@
 
 ## Building
 
-[build-mate-file-manager.sh](/_export/code/mate-file-manager?codeblock=0
-"Download Snippet")
-
-    
-    
-    
-    #!/bin/sh
-    # Define version
-    release="1.1"
-    version="1.1.0"
-    package="mate-file-manager"
-    # Get
-    wget -c http://pub.mate-desktop.org/releases/$release/$package-$version.tar.bz2
-    # Extract
-    tar xvjf $package-$version.tar.bz2
-    # Go to inside folder
-    cd $package-$version
-    # Configure
-    ./autogen.sh --prefix=/usr --sysconfdir=/etc \
-            --localstatedir=/var --disable-static \
-            --libexecdir=/usr/lib/mate-file-manager
-    # Compile
-    make
-    # Install
-    sudo make install
+```bash
+$ cat build-mate-file-manager.sh
+#!/bin/sh
+# Define version
+release="1.1"
+version="1.1.0"
+package="mate-file-manager"
+# Get
+wget -c http://pub.mate-desktop.org/releases/$release/$package-$version.tar.bz2
+# Extract
+tar xvjf $package-$version.tar.bz2
+# Go to inside folder
+cd $package-$version
+# Configure
+./autogen.sh --prefix=/usr --sysconfdir=/etc \
+        --localstatedir=/var --disable-static \
+        --libexecdir=/usr/lib/mate-file-manager
+# Compile
+make
+# Install
+sudo make install
+```
 

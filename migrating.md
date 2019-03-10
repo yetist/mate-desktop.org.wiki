@@ -6,7 +6,7 @@ avoid conflicts with Gnome 3. If you are using an older version of Mate
 
 ## Applications
 
-See the complete list at [Applications](/applications "applications").
+See the complete list at [Applications](./applications).
 
 Some applications that have not changed:
 
@@ -78,11 +78,9 @@ dependencies and verify that they are correct.
 This is a list of words that I used to avoid conflicts with GNOME3, and, among
 other things, to prevent issues of “deprecation”.
 
-[migrate.sh](/_export/code/migrating?codeblock=1 "Download Snippet")
+migrate.sh
 
-    
-    
-    
+```bash
      #!/bin/bash
     # Copyright © 2011 Perberos
     #
@@ -314,4 +312,4 @@ other things, to prevent issues of “deprecation”.
     		echo "$datacontent" > "$pkgdir/$filename"
     	fi
     done
-
+```

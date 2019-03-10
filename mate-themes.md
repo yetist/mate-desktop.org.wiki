@@ -4,18 +4,15 @@
 
   * murrine engine (for aldabra theme)
 
-  * [mate-icon-theme](/mate-icon-theme "mate-icon-theme")
+  * [mate-icon-theme](./mate-icon-theme)
 
   * gtk-engines
 
 ## Building
 
-[build-mate-themes.sh](/_export/code/mate-themes?codeblock=0 "Download
-Snippet")
+build-mate-themes.sh
 
-    
-    
-    
+```bash
     #!/bin/sh
     # Define version
     release="1.1"
@@ -34,4 +31,4 @@ Snippet")
     make
     # Install
     sudo make install
-
+```

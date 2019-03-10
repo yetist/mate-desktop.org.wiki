@@ -4,12 +4,9 @@
 
 ## Building
 
-[build-mate-power-manager.sh](/_export/code/mate-power-manager?codeblock=0
-"Download Snippet")
+build-mate-power-manager.sh
 
-    
-    
-    
+```bash
     #!/bin/sh
     # Define version
     release="1.1"
@@ -29,4 +26,4 @@
     make
     # Install
     sudo make install
-
+```

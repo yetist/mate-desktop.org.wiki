@@ -4,7 +4,7 @@
 
   * intltool >= 0.40.0
 
-  * [mate-conf](/mate-conf "mate-conf")
+  * [mate-conf](./mate-conf)
 
   * gtk+-2.0 >= 2.18.0
 
@@ -18,7 +18,7 @@
 
   * libwnck-1.0
 
-  * [libmatewnck](/libmatewnck "libmatewnck")
+  * [libmatewnck](./libmatewnck)
 
   * startup-notification >= 0.9
 
@@ -26,12 +26,9 @@
 
 ## Building
 
-[build-mate-notification-daemon.sh](/_export/code/mate-notification-
-daemon?codeblock=0 "Download Snippet")
+build-mate-notification-daemon.sh
 
-    
-    
-    
+```bash
     #!/bin/sh
     # Define version
     release="1.1"
@@ -51,4 +48,4 @@ daemon?codeblock=0 "Download Snippet")
     make
     # Install
     sudo make install
-
+```
