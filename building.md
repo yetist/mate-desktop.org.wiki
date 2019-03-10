@@ -117,55 +117,55 @@ _TODO_ : complete list, for now see [MATE 1.6 build order](./building-1.6)
 
   * [mate-utils](./mate-utils)
 
-  * [mate-system-tools](./mate-system-tools "mate-system-tools")
+  * [mate-system-tools](./mate-system-tools)
 
-  * [mate-system-monitor](./mate-system-monitor "mate-system-monitor")
+  * [mate-system-monitor](./mate-system-monitor)
 
-  * [mate-image-viewer](./mate-image-viewer "mate-image-viewer")
+  * [mate-image-viewer](./mate-image-viewer)
 
-  * [mate-file-archiver](./mate-file-archiver "mate-file-archiver") (engrampa)
+  * [mate-file-archiver](./mate-file-archiver) (engrampa)
 
-  * [mate-document-viewer](./mate-document-viewer "mate-document-viewer") (atril)
+  * [mate-document-viewer](./mate-document-viewer) (atril)
 
-  * [mate-file-manager-sendto](./mate-file-manager-sendto "mate-file-manager-sendto") (nautilus sendto)
+  * [mate-file-manager-sendto](./mate-file-manager-sendto) (nautilus sendto)
 
-  * [mate-file-manager-gksu](./mate-file-manager-gksu "mate-file-manager-gksu")
+  * [mate-file-manager-gksu](./mate-file-manager-gksu)
 
-  * [mate-bluetooth](./mate-bluetooth "mate-bluetooth")
+  * [mate-bluetooth](./mate-bluetooth)
 
-  * [mate-user-share](./mate-user-share "mate-user-share")
+  * [mate-user-share](./mate-user-share)
 
-  * [mate-media](./mate-media "mate-media")
+  * [mate-media](./mate-media)
 
-  * [mate-power-manager](./mate-power-manager "mate-power-manager")
+  * [mate-power-manager](./mate-power-manager)
 
-  * [python-corba](./python-corba "python-corba") (ex pyorbit)
+  * [python-corba](./python-corba) (ex pyorbit)
 
-  * [python-mate](./python-mate "python-mate")
+  * [python-mate](./python-mate)
 
-  * [python-mate-desktop](./python-mate-desktop "python-mate-desktop")
+  * [python-mate-desktop](./python-mate-desktop)
 
-  * [python-caja](./python-caja "python-caja") (ex python-nautilus)
+  * [python-caja](./python-caja) (ex python-nautilus)
 
-  * [mate-menu-editor](./mate-menu-editor "mate-menu-editor")
+  * [mate-menu-editor](./mate-menu-editor)
 
-  * [mate-file-manager-open-terminal](./mate-file-manager-open-terminal "mate-file-manager-open-terminal") (nautilus open terminal)
+  * [mate-file-manager-open-terminal](./mate-file-manager-open-terminal) (nautilus open terminal)
 
-  * [mate-file-manager-image-converter](./mate-file-manager-image-converter "mate-file-manager-image-converter")
+  * [mate-file-manager-image-converter](./mate-file-manager-image-converter)
 
-  * [ffmpegthumbnailer-caja](./ffmpegthumbnailer-caja "ffmpegthumbnailer-caja")
+  * [ffmpegthumbnailer-caja](./ffmpegthumbnailer-caja)
 
-  * [mate-applets](./mate-applets "mate-applets") (extra panel applets)
+  * [mate-applets](./mate-applets) (extra panel applets)
 
-  * [mate-sensors-applet](./mate-sensors-applet "mate-sensors-applet")
+  * [mate-sensors-applet](./mate-sensors-applet)
 
-  * [mate-netspeed](./mate-netspeed "mate-netspeed")
+  * [mate-netspeed](./mate-netspeed)
 
-  * [mate-icon-theme-faenza](./mate-icon-theme-faenza "mate-icon-theme-faenza")
+  * [mate-icon-theme-faenza](./mate-icon-theme-faenza)
 
-  * [mate-indicator-applet](./mate-indicator-applet "mate-indicator-applet")
+  * [mate-indicator-applet](./mate-indicator-applet)
 
-  * [caja-dropbox](./caja-dropbox "caja-dropbox")
+  * [caja-dropbox](./caja-dropbox)
 
 ## HAX!
 
@@ -173,19 +173,19 @@ I have made this shell script to build and install in one command. _IT 'S NOT
 RECOMMENDED._
 
 ```bash
-    #!/bin/sh
+#!/bin/sh
 
-    build_func() {
-        ./configure \
-            --prefix=/usr \
-            --sysconfdir=/etc \
-            --localstatedir=/var \
-            --disable-static || return 1
-        make || return 1
-        su -c"make install"
-    }
+build_func() {
+    ./configure \
+        --prefix=/usr \
+        --sysconfdir=/etc \
+        --localstatedir=/var \
+        --disable-static || return 1
+    make || return 1
+    su -c"make install"
+}
 
-    build_func
+build_func
 ```
 
 Edit ./configure if you want. You can prevent GNOME conflicts by adding
