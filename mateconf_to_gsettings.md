@@ -1,12 +1,12 @@
 # MateConf to GSettings
 
-  * [Migration status](/status:1.6 "status:1.6")
+  * [Migration status](./status-1.6)
 
-  * [GNOME Goal: Gconf to GSettings migration](http://live.gnome.org/GnomeGoals/GSettingsMigration "http://live.gnome.org/GnomeGoals/GSettingsMigration")
+  * [GNOME Goal: Gconf to GSettings migration](http://live.gnome.org/GnomeGoals/GSettingsMigration)
 
-  * [GSettings porting guide](http://developer.gnome.org/gio/stable/ch29.html "http://developer.gnome.org/gio/stable/ch29.html")
+  * [GSettings porting guide](http://developer.gnome.org/gio/stable/ch29.html)
 
-  * [DConf (main GSettings backend)](http://live.gnome.org/dconf "http://live.gnome.org/dconf")
+  * [DConf (main GSettings backend)](http://live.gnome.org/dconf)
 
 ## Before you start
 
@@ -18,16 +18,12 @@ converted to GSettings at the same time or that the program responsible for
 configuring that setting continues to update the value in both places.
 
 It is always a good idea to have a look at how others have handled similar
-problems before. An examplaric conversion can be found e.g. in the [gsettings-
-tutorial](http://git.gnome.org/browse/gnome-utils/log/?h=gsettings-tutorial
-"http://git.gnome.org/browse/gnome-utils/log/?h=gsettings-tutorial") branch of
+problems before. An examplaric conversion can be found e.g. in the
+[gsettings-tutorial](http://git.gnome.org/browse/gnome-utils/log/?h=gsettings-tutorial) branch of
 gnome-utils.
 
-You can see also the [commit](https://github.com/mate-desktop/mate-
-notification-daemon/commit/2d7e34441f4d33dc1edb5e9871b66b4977069bae
-"https://github.com/mate-desktop/mate-notification-
-daemon/commit/2d7e34441f4d33dc1edb5e9871b66b4977069bae") that migrate mate-
-notification-daemon to learn how to convert a package to GSettings.
+You can see also the [commit](https://github.com/mate-desktop/mate-notification-daemon/commit/2d7e34441f4d33dc1edb5e9871b66b4977069bae)
+that migrate mate-notification-daemon to learn how to convert a package to GSettings.
 
 ## Conceptual differences
 
@@ -57,102 +53,34 @@ writing values are just the key names, not the full path.
 
 Most people use MateConf via the high-level MateConfClient API. The
 corresponding API is the
-[GSettings](http://developer.gnome.org/gio/stable/GSettings.html
-"http://developer.gnome.org/gio/stable/GSettings.html") object. While not
+[GSettings](http://developer.gnome.org/gio/stable/GSettings.html) object. While not
 every MateConfClient function has a direct GSettings equivalent, many do:
 
 MateConfClient |  GSettings  
 ---|---  
-mateconf_client_get_default() |  no direct equivalent, instead you call
-[g_settings_new()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-new "http://developer.gnome.org/gio/stable/GSettings.html#g-settings-new") for
-the schemas you use  
-mateconf_client_set() |
-[g_settings_set()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-set "http://developer.gnome.org/gio/stable/GSettings.html#g-settings-set")  
-mateconf_client_get() |
-[g_settings_get()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-get "http://developer.gnome.org/gio/stable/GSettings.html#g-settings-get")  
-mateconf_client_get_bool() |
-[g_settings_get_boolean()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-get-boolean "http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-get-boolean")  
-mateconf_client_set_bool() |
-[g_settings_set_boolean()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-set-boolean "http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-set-boolean")  
-mateconf_client_get_int() |
-[g_settings_get_int()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-get-int "http://developer.gnome.org/gio/stable/GSettings.html#g-settings-get-
-int")  
-mateconf_client_set_int() |
-[g_settings_set_int()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-set-int "http://developer.gnome.org/gio/stable/GSettings.html#g-settings-set-
-int")  
-mateconf_client_get_float() |
-[g_settings_get_double()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-get-double "http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-get-double")  
-mateconf_client_set_float() |
-[g_settings_set_double()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-set-double "http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-set-double")  
-mateconf_client_get_string() |
-[g_settings_get_string()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-get-string "http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-get-string")  
-mateconf_client_set_string() |
-[g_settings_set_string()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-set-string "http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-set-string")  
-mateconf_client_get_list() |  for string lists, see
-[g_settings_get_strv()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-get-strv "http://developer.gnome.org/gio/stable/GSettings.html#g-settings-get-
-strv"), else see
-[g_settings_get_value()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-get-value "http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-get-value") and [GVariant](http://developer.gnome.org/glib/stable/glib/glib-
-GVariant.html#GVariant "http://developer.gnome.org/glib/stable/glib/glib-
-GVariant.html#GVariant") API  
-mateconf_client_set_list() |  for string lists, see
-[g_settings_set_strv()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-set-strv "http://developer.gnome.org/gio/stable/GSettings.html#g-settings-set-
-strv"), else see
-[g_settings_set_value()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-set-value "http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-set-value") and [GVariant](http://developer.gnome.org/glib/stable/glib/glib-
-GVariant.html#GVariant "http://developer.gnome.org/glib/stable/glib/glib-
-GVariant.html#GVariant") API  
-mateconf_entry_get_is_writable() |
-[g_settings_is_writable()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-is-writable "http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-is-writable")  
-mateconf_client_notify_add() |  not required, the
-["changed"](http://developer.gnome.org/gio/stable/GSettings.html#GSettings-
-changed "http://developer.gnome.org/gio/stable/GSettings.html#GSettings-
-changed") signal is emitted automatically  
-mateconf_client_add_dir() |  not required, each GSettings instance
-automatically watches all keys in its path  
-MateConfChangeSet |
-[g_settings_delay()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-delay "http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-delay"),
-[g_settings_apply()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-apply "http://developer.gnome.org/gio/stable/GSettings.html#g-settings-apply")  
-mateconf_client_get_default_from_schema() |  no equivalent, applications are
-expected to know their schema  
-mateconf_client_all_entries() |  no equivalent, applications are expected to
-know their schema, and GSettings does not allow schema-less entries  
+mateconf_client_get_default() |  no direct equivalent, instead you call [g_settings_new()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-new) for the schemas you use  
+mateconf_client_set() | [g_settings_set()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-set)  
+mateconf_client_get() | [g_settings_get()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-get)  
+mateconf_client_get_bool() | [g_settings_get_boolean()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-get-boolean)  
+mateconf_client_set_bool() | [g_settings_set_boolean()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-set-boolean)  
+mateconf_client_get_int() | [g_settings_get_int()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-get-int)  
+mateconf_client_set_int() | [g_settings_set_int()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-set-int)  
+mateconf_client_get_float() | [g_settings_get_double()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-get-double)  
+mateconf_client_set_float() | [g_settings_set_double()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-set-double)  
+mateconf_client_get_string() | [g_settings_get_string()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-get-string)  
+mateconf_client_set_string() | [g_settings_set_string()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-set-string)  
+mateconf_client_get_list() |  for string lists, see [g_settings_get_strv()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-get-strv), else see [g_settings_get_value()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-get-value) and [GVariant](http://developer.gnome.org/glib/stable/glib/glib-GVariant.html#GVariant) API  
+mateconf_client_set_list() |  for string lists, see [g_settings_set_strv()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-set-strv), else see [g_settings_set_value()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-set-value) and [GVariant](http://developer.gnome.org/glib/stable/glib/glib-GVariant.html#GVariant) API  
+mateconf_entry_get_is_writable() | [g_settings_is_writable()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-is-writable)  
+mateconf_client_notify_add() |  not required, the ["changed"](http://developer.gnome.org/gio/stable/GSettings.html#GSettings-changed) signal is emitted automatically  
+mateconf_client_add_dir() |  not required, each GSettings instance automatically watches all keys in its path  
+MateConfChangeSet | [g_settings_delay()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-delay), [g_settings_apply()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-apply)  
+mateconf_client_get_default_from_schema() |  no equivalent, applications are expected to know their schema  
+mateconf_client_all_entries() |  no equivalent, applications are expected to know their schema, and GSettings does not allow schema-less entries  
 mateconf_client_get_without_default() |  no equivalent  
-mateconf_bridge_bind_property() |
-[g_settings_bind()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-bind "http://developer.gnome.org/gio/stable/GSettings.html#g-settings-bind")  
-mateconf_bridge_bind_property_full() |
-[g_settings_bind_with_mapping()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-bind-with-mapping
-"http://developer.gnome.org/gio/stable/GSettings.html#g-settings-bind-with-
-mapping")  
-  
+mateconf_bridge_bind_property() | [g_settings_bind()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-bind)  
+mateconf_bridge_bind_property_full() | [g_settings_bind_with_mapping()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-bind-with-mapping)  
+ 
 MateConfBridge was a third-party library that used MateConf to bind an object
 property to a particular configuration key. GSettings offers this service
 itself.
@@ -174,24 +102,13 @@ MateConf requires you to call **mateconf_client_add_dir()** and
 this is not necessary; signals get emitted automatically for every change.
 
 The
-["changed"](http://developer.gnome.org/gio/stable/GSettings.html#GSettings-
-changed "http://developer.gnome.org/gio/stable/GSettings.html#GSettings-
-changed") signal is emitted for each changed key. There is also a ["change-
-event"](http://developer.gnome.org/gio/stable/GSettings.html#GSettings-change-
-event "http://developer.gnome.org/gio/stable/GSettings.html#GSettings-change-
-event") signal that you can handle if you need to see groups of keys that get
+["changed"](http://developer.gnome.org/gio/stable/GSettings.html#GSettings-changed) signal is emitted for each changed key.
+There is also a ["change-event"](http://developer.gnome.org/gio/stable/GSettings.html#GSettings-change-event) signal that you can handle if you need to see groups of keys that get
 changed at the same time.
 
 GSettings also notifies you about changes in writability of keys, with the
-["writable-
-changed"](http://developer.gnome.org/gio/stable/GSettings.html#GSettings-
-writable-changed
-"http://developer.gnome.org/gio/stable/GSettings.html#GSettings-writable-
-changed") signal (and the ["writable-change-
-event"](http://developer.gnome.org/gio/stable/GSettings.html#GSettings-
-writable-change-event
-"http://developer.gnome.org/gio/stable/GSettings.html#GSettings-writable-
-change-event") signal).
+["writable-changed"](http://developer.gnome.org/gio/stable/GSettings.html#GSettings-writable-changed) signal
+(and the ["writable-change-event"](http://developer.gnome.org/gio/stable/GSettings.html#GSettings-writable-change-event) signal).
 
 ## Change sets
 
@@ -201,23 +118,16 @@ atomically, which is one of its shortcomings).
 
 Instead of a separate object to represent a change set, GSettings has a
 'delayed-apply' mode, which can be turned on for a GSettings object by calling
-[g_settings_delay()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-delay "http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-delay"). In this mode, changes done to the GSettings object are not applied -
+[g_settings_delay()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-delay).
+In this mode, changes done to the GSettings object are not applied -
 they are still visible when calling
-[g_settings_get()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-get "http://developer.gnome.org/gio/stable/GSettings.html#g-settings-get") on
+[g_settings_get()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-get) on
 the same object, but not to other GSettings instances or even other processes.
 
 To apply the pending changes all at once (GSettings does atomicity here), call
-[g_settings_apply()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-apply "http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-apply"). To revert the pending changes, call
-[g_settings_revert()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-revert "http://developer.gnome.org/gio/stable/GSettings.html#g-settings-
-revert") or just drop the reference to the
-[GSettings](http://developer.gnome.org/gio/stable/GSettings.html
-"http://developer.gnome.org/gio/stable/GSettings.html") object.
+[g_settings_apply()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-apply). To revert the pending changes, call
+[g_settings_revert()](http://developer.gnome.org/gio/stable/GSettings.html#g-settings-revert) or just drop the reference to the
+[GSettings](http://developer.gnome.org/gio/stable/GSettings.html) object.
 
 ## Schema conversion
 
@@ -289,9 +199,9 @@ subdirectories of all _XDG_DATA_DIRS_ directories, so if you install your
 schema in a different location, you need to set the _XDG_DATA_DIRS_
 environment variable appropriately.
 
-Schemas are compiled into binary form by the [glib-compile-
-schemas](http://developer.gnome.org/gio/stable/glib-compile-schemas.html
-"http://developer.gnome.org/gio/stable/glib-compile-schemas.html") utility.
+Schemas are compiled into binary form by the
+[glib-compile-schemas](http://developer.gnome.org/gio/stable/glib-compile-schemas.html) utility.
+
 GIO provides a _glib_compile_schemas_ variable for the schema compiler.
 
 You can ignore all of this by using the provided m4 macros. To do this, add to
@@ -309,7 +219,7 @@ The corresponding _Makefile.am_ fragment looks like this:
      gsettings_SCHEMAS = my.app.gschema.xml
      
     # include the appropriate makefile rules for schema handling
-    @[[email protected]](/cdn-cgi/l/email-protection)
+    @[[email protected]](./cdn-cgi/l/email-protection)
 
 This is not sufficient on its own. You need to mention what the source of the
 _my.app.gschema.xml_ file is. If the schema file is distributed directly with
@@ -320,13 +230,9 @@ source files used by that rule.
 
 One possible pitfall in doing schema conversion is that the default values in
 GSettings schemas are parsed by the
-[GVariant](http://developer.gnome.org/glib/stable/glib/glib-
-GVariant.html#GVariant "http://developer.gnome.org/glib/stable/glib/glib-
-GVariant.html#GVariant") parser. This means that strings need to include
+[GVariant](http://developer.gnome.org/glib/stable/glib/glib-GVariant.html#GVariant) parser. This means that strings need to include
 quotes in the  XML. Also note that the types are now specified as
-[GVariant](http://developer.gnome.org/glib/stable/glib/glib-
-GVariant.html#GVariant "http://developer.gnome.org/glib/stable/glib/glib-
-GVariant.html#GVariant") type strings.
+[GVariant](http://developer.gnome.org/glib/stable/glib/glib-GVariant.html#GVariant) type strings.
 
     
     
@@ -406,8 +312,8 @@ separated by a completely empty line.
 Translations for these strings will also be handled via gettext, so you should
 arrange for these strings to be extracted into your gettext catalog. One way
 to do that is to use intltool. For that, you use <_summary> and <_description>
-elements in a .gschema.xml.in file and use @INTLTOOL_XML[[email
-protected]](/cdn-cgi/l/email-protection) in your Makefile.am to produce the
+elements in a .gschema.xml.in file and use @INTLTOOL_XML_NOMERGE_RULE@
+ in your Makefile.am to produce the
 .gschema.xml file. The NOMERGE part of the rule instructs intltool to extract
 translatable strings, but not merge the translations back into the generated
 xml file.
@@ -429,18 +335,16 @@ your application you must ensure that all key names are valid.
 
 ## Data conversion
 
-[Copied from [GIO Reference Manual: Data
-conversion](http://developer.gnome.org/gio/2.28/ch28s07.html
-"http://developer.gnome.org/gio/2.28/ch28s07.html") and adoped for MATE]
+[Copied from [GIO Reference Manual: Dataconversion](http://developer.gnome.org/gio/2.28/ch28s07.html) and adoped for MATE]
 
 MateConf comes with a GSettings backend that can be used to facility the
 transition to the GSettings API until you are ready to make the jump to a
 different backend (most likely dconf). To use it, you need to set the
 GSETTINGS_BACKEND to 'mateconf', e.g. by using
 
-    
-    
-      g_setenv ("GSETTINGS_BACKEND", "mateconf", TRUE);
+```
+g_setenv ("GSETTINGS_BACKEND", "mateconf", TRUE);
+```
 
 early on in your program. Note that this backend is meant purely as a
 transition tool, and should not be used in production.
@@ -459,16 +363,16 @@ for.
 
 Here is an example:
 
-    
-    
-    [org.mate.fonts]
-    antialiasing = /desktop/mate/font_rendering/antialiasing
-    dpi = /desktop/mate/font_rendering/dpi
-    hinting = /desktop/mate/font_rendering/hinting
-    rgba-order = /desktop/mate/font_rendering/rgba_order
-     
-    [apps.myapp:/path/to/myapps/]
-    some-odd-key1 = /apps/myapp/some_ODD-key1
+```
+[org.mate.fonts]
+antialiasing = /desktop/mate/font_rendering/antialiasing
+dpi = /desktop/mate/font_rendering/dpi
+hinting = /desktop/mate/font_rendering/hinting
+rgba-order = /desktop/mate/font_rendering/rgba_order
+
+[apps.myapp:/path/to/myapps/]
+some-odd-key1 = /apps/myapp/some_ODD-key1
+```
 
 The last key demonstrates that it may be necessary to modify the key name to
 comply with stricter GSettings key name rules. Of course, that means your
@@ -496,40 +400,40 @@ your data conversion script has been run yet and, if not, will attempt to
 invoke the tool to run it. You should adapt it to your application as you see
 fit.
 
-    
-    
-    static void
-    ensure_migrated (const gchar *name)
+```
+static void
+ensure_migrated (const gchar *name)
+{
+  gboolean needed = TRUE;
+  GKeyFile *kf;
+  gchar **list;
+  gsize i, n;
+
+  kf = g_key_file_new ();
+
+  g_key_file_load_from_data_dirs (kf, "gsettings-data-convert",
+                                  NULL, G_KEY_FILE_NONE, NULL);
+  list = g_key_file_get_string_list (kf, "State", "converted", &n, NULL);
+
+  if (list)
     {
-      gboolean needed = TRUE;
-      GKeyFile *kf;
-      gchar **list;
-      gsize i, n;
-     
-      kf = g_key_file_new ();
-     
-      g_key_file_load_from_data_dirs (kf, "gsettings-data-convert",
-                                      NULL, G_KEY_FILE_NONE, NULL);
-      list = g_key_file_get_string_list (kf, "State", "converted", &n, NULL);
-     
-      if (list)
-        {
-          for (i = 0; i < n; i++)
-            if (strcmp (list[i], name) == 0)
-              {
-                needed = FALSE;
-                break;
-              }
-     
-          g_strfreev (list);
-        }
-     
-      g_key_file_free (kf);
-     
-      if (needed)
-        g_spawn_command_line_sync ("gsettings-data-convert",
-                                   NULL, NULL, NULL, NULL);
+      for (i = 0; i < n; i++)
+        if (strcmp (list[i], name) == 0)
+          {
+            needed = FALSE;
+            break;
+          }
+
+      g_strfreev (list);
     }
+
+  g_key_file_free (kf);
+
+  if (needed)
+    g_spawn_command_line_sync ("gsettings-data-convert",
+                               NULL, NULL, NULL, NULL);
+}
+```
 
 Although there is the possibility that the gsettings-data-convert script will
 end up running multiple times concurrently with this approach, it is believed
