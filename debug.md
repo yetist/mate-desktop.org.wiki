@@ -27,5 +27,5 @@ mate-settings-daemon --no-daemon --debug
 ## mate-window-manager (marco)
 
 ```bash
-    MARCO_DEBUG=1 marco --replace
+MARCO_DEBUG=1 marco --replace
 ```
