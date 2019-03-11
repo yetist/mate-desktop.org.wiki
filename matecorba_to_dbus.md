@@ -266,7 +266,7 @@ org.mate.panel.MateWncklet.mate-panel-applet.in.in
     
     [Applet Factory]
     Id=MateWnckletFactory
-    Location=@[[email protected]](./cdn-cgi/l/email-protection)
+    Location=@LOCATION@
     _Name=Window Navigation Applet Factory
     _Description=Factory for the window navigation related applets
      
@@ -278,7 +278,7 @@ org.mate.panel.MateWncklet.mate-panel-applet.in.in
     X-MATE-Bugzilla-Bugzilla=MATE
     X-MATE-Bugzilla-Product=mate-panel
     X-MATE-Bugzilla-Component=window selector
-    X-MATE-Bugzilla-Version=@[[email protected]](./cdn-cgi/l/email-protection)
+    X-MATE-Bugzilla-Version=@VERSION@
     X-MATE-Bugzilla-OtherBinaries=matewnck-applet
      
     [WorkspaceSwitcherApplet]
@@ -289,7 +289,7 @@ org.mate.panel.MateWncklet.mate-panel-applet.in.in
     X-MATE-Bugzilla-Bugzilla=MATE
     X-MATE-Bugzilla-Product=mate-panel
     X-MATE-Bugzilla-Component=workspace switcher
-    X-MATE-Bugzilla-Version=@[[email protected]](./cdn-cgi/l/email-protection)
+    X-MATE-Bugzilla-Version=@VERSION@
     X-MATE-Bugzilla-OtherBinaries=matewnck-applet
      
     [WindowListApplet]
@@ -300,7 +300,7 @@ org.mate.panel.MateWncklet.mate-panel-applet.in.in
     X-MATE-Bugzilla-Bugzilla=MATE
     X-MATE-Bugzilla-Product=mate-panel
     X-MATE-Bugzilla-Component=window list
-    X-MATE-Bugzilla-Version=@[[email protected]](./cdn-cgi/l/email-protection)
+    X-MATE-Bugzilla-Version=@VERSION@
     X-MATE-Bugzilla-OtherBinaries=matewnck-applet
      
     [ShowDesktopApplet]
@@ -311,7 +311,7 @@ org.mate.panel.MateWncklet.mate-panel-applet.in.in
     X-MATE-Bugzilla-Bugzilla=MATE
     X-MATE-Bugzilla-Product=mate-panel
     X-MATE-Bugzilla-Component=Show Desktop Button
-    X-MATE-Bugzilla-Version=@[[email protected]](./cdn-cgi/l/email-protection)
+    X-MATE-Bugzilla-Version=@VERSION@
     X-MATE-Bugzilla-OtherBinaries=matewnck-applet
 
 ### D-Bus service file
@@ -325,7 +325,7 @@ org.mate.panel.applet.MateWnckletFactory.service.in
     
     [D-BUS Service]
     Name=org.mate.panel.applet.MateWnckletFactory
-    Exec=@[[email protected]](./cdn-cgi/l/email-protection)
+    Exec=@LOCATION@
 
 ### Build system (configure)
 
@@ -357,9 +357,9 @@ This is the macro you use when setting up the applet menu
             $(AM_V_GEN)sed \                                                                                                                                     
                 -e "s|\@LIBEXECDIR\@|$(libexecdir)|" \                                                                                                           
                 -e "s|\@VERSION\@|$(PACKAGE_VERSION)|" \                                                                                                         
-                $< > [[email protected]](./cdn-cgi/l/email-protection)
+                $< > $@
      
-    %.mate-panel-applet: %.mate-panel-applet.in $(INTLTOOL_MERGE) $(wildcard $(top_srcdir)/po/*po) ; $(INTLTOOL_MERGE) $(top_srcdir)/po $< [[email protected]](./cdn-cgi/l/email-protection) -d -u -c $(top_builddir)/po/.intltool-merge-cache
+    %.mate-panel-applet: %.mate-panel-applet.in $(INTLTOOL_MERGE) $(wildcard $(top_srcdir)/po/*po) ; $(INTLTOOL_MERGE) $(top_srcdir)/po $< $@ -d -u -c $(top_builddir)/po/.intltool-merge-cache
 
 This rule should probably be moved to intltool as something like:
 
@@ -378,7 +378,7 @@ This rule should probably be moved to intltool as something like:
     org.mate.panel.applet.FishAppletFactory.service: $(service_in_files)
             $(AM_V_GEN)sed \
                 -e "s|\@LOCATION\@|$(APPLET_LOCATION)|" \
-                $< > [[email protected]](./cdn-cgi/l/email-protection)
+                $< > $@
 
   * Add mate-panel-applet .in.in and service file to EXTRA_DIST and $(applet_DATA) $(applet_DATA).in to CLEANFILES
 

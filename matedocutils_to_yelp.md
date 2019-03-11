@@ -10,7 +10,7 @@ index.docbook.
     #! /bin/bash
 
     sed -i '/mate-doc-utils.make/d' Makefile.am
-    sed -i 's/dist-hook: doc-dist-hook/@[[email protected]](./cdn-cgi/l/email-protection)/' Makefile.am
+    sed -i 's/dist-hook: doc-dist-hook/@YELP_HELP_RULES@/' Makefile.am
     sed -i 's/DOC_MODULE/HELP_ID/' Makefile.am
     sed -i 's/DOC_ENTITIES = /HELP_FILES = index.docbook /' Makefile.am
     sed -i 's/DOC_FIGURES/HELP_MEDIA/' Makefile.am

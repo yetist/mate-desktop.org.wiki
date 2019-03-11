@@ -219,7 +219,7 @@ The corresponding _Makefile.am_ fragment looks like this:
      gsettings_SCHEMAS = my.app.gschema.xml
      
     # include the appropriate makefile rules for schema handling
-    @[[email protected]](./cdn-cgi/l/email-protection)
+    @GSETTINGS_RULES@
 
 This is not sufficient on its own. You need to mention what the source of the
 _my.app.gschema.xml_ file is. If the schema file is distributed directly with
