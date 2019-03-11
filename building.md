@@ -79,9 +79,9 @@ _TODO_ : complete list, for now see [MATE 1.6 build order](./building-1.6)
 
   * [mate-icon-theme](./mate-icon-theme)
 
-  * [caja](./caja "caja")
+  * [caja](./caja)
 
-  * [marco](./marco "marco")
+  * [marco](./marco)
 
   * [mate-settings-daemon](./mate-settings-daemon)
 

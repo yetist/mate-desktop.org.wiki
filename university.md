@@ -18,39 +18,39 @@ This page contains the related documentation.
 
 #### C
 
-  * [C Programming (Wikibooks)](http://en.wikibooks.org/wiki/C_Programming "http://en.wikibooks.org/wiki/C_Programming")
+  * [C Programming (Wikibooks)](http://en.wikibooks.org/wiki/C_Programming)
 
-  * [The C programming Language by B. W. Kernighan and D. M. Ritchie](http://net.pku.edu.cn/~course/cs101/2008/resource/The_C_Programming_Language.pdf "http://net.pku.edu.cn/~course/cs101/2008/resource/The_C_Programming_Language.pdf")
+  * [The C programming Language by B. W. Kernighan and D. M. Ritchie](http://net.pku.edu.cn/~course/cs101/2008/resource/The_C_Programming_Language.pdf)
 
 #### Python
 
-  * [Python Documentation](http://www.python.org/doc/ "http://www.python.org/doc/")
+  * [Python Documentation](http://www.python.org/doc/)
 
-  * [Python Programming (Wikibooks)](http://en.wikibooks.org/wiki/Python_Programming "http://en.wikibooks.org/wiki/Python_Programming")
+  * [Python Programming (Wikibooks)](http://en.wikibooks.org/wiki/Python_Programming)
 
 ### Libraries
 
 #### GLIB
 
-  * [GLib Reference Manual](http://developer.gnome.org/glib/2.38/ "http://developer.gnome.org/glib/2.38/")
+  * [GLib Reference Manual](http://developer.gnome.org/glib/2.38/)
 
-  * [GIO Reference Manual](http://developer.gnome.org/gio/2.38/ "http://developer.gnome.org/gio/2.38/")
+  * [GIO Reference Manual](http://developer.gnome.org/gio/2.38/)
 
 #### GTK2
 
-  * [GTK+ 2 Reference Manual](http://developer.gnome.org/gtk2/2.24/ "http://developer.gnome.org/gtk2/2.24/")
+  * [GTK+ 2 Reference Manual](http://developer.gnome.org/gtk2/2.24/)
 
-  * [GDK2 Reference Manual](http://developer.gnome.org/gdk2/2.24/ "http://developer.gnome.org/gdk2/2.24/")
+  * [GDK2 Reference Manual](http://developer.gnome.org/gdk2/2.24/)
 
 #### GTK3
 
-  * [GTK+ 3 Reference Manual](http://developer.gnome.org/gtk3/3.10/ "http://developer.gnome.org/gtk3/3.10/")
+  * [GTK+ 3 Reference Manual](http://developer.gnome.org/gtk3/3.10/)
 
-  * [GDK3 Reference Manual](http://developer.gnome.org/gdk3/3.10/ "http://developer.gnome.org/gdk3/3.10/")
+  * [GDK3 Reference Manual](http://developer.gnome.org/gdk3/3.10/)
 
 #### Cairo
 
-  * [Cairo documentation](http://cairographics.org/documentation/ "http://cairographics.org/documentation/")
+  * [Cairo documentation](http://cairographics.org/documentation/)
 
 ### Version control system
 
@@ -58,21 +58,21 @@ This page contains the related documentation.
 
 git is the distributed revision control used in MATE Desktop project
 
-  * [Documentation](http://git-scm.com/documentation "http://git-scm.com/documentation")
+  * [Documentation](http://git-scm.com/documentation)
 
-  * [Set up git](https://help.github.com/articles/set-up-git "https://help.github.com/articles/set-up-git")
+  * [Set up git](https://help.github.com/articles/set-up-git)
 
-  * [Basic Branching and Merging](http://git-scm.com/book/en/Git-Branching-Basic-Branching-and-Merging "http://git-scm.com/book/en/Git-Branching-Basic-Branching-and-Merging")
+  * [Basic Branching and Merging](http://git-scm.com/book/en/Git-Branching-Basic-Branching-and-Merging)
 
 #### GitHub
 
 MATE Desktop project uses GitHub for repositories hosting.
 
-  * [Help](https://help.github.com/ "https://help.github.com/")
+  * [Help](https://help.github.com/)
 
-  * [Fork A Repo](https://help.github.com/articles/fork-a-repo "https://help.github.com/articles/fork-a-repo")
+  * [Fork A Repo](https://help.github.com/articles/fork-a-repo)
 
-  * [Using Pull Requests](https://help.github.com/articles/using-pull-requests "https://help.github.com/articles/using-pull-requests")
+  * [Using Pull Requests](https://help.github.com/articles/using-pull-requests)
 
-  * [Creating a pull request](https://help.github.com/articles/creating-a-pull-request "https://help.github.com/articles/creating-a-pull-request")
+  * [Creating a pull request](https://help.github.com/articles/creating-a-pull-request)
 

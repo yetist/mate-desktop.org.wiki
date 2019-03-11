@@ -24,42 +24,42 @@ The following basic suggestions might be useful for translators:
 
 ## Developers
 
-  * Install transifex-client ([documentation](http://help.transifex.com/features/client/index.html "http://help.transifex.com/features/client/index.html")).
+  * Install transifex-client ([documentation](http://help.transifex.com/features/client/index.html)).
 
   * Create a `.tx/config` file for the project like this:
 
 ```
-    [main]
-    host = https://www.transifex.com
+[main]
+host = https://www.transifex.com
 
-    [MATE.$package]
-    file_filter = po/<lang>.po
-    source_file = po/$package.pot
-    source_lang = en
+[MATE.$package]
+file_filter = po/<lang>.po
+source_file = po/$package.pot
+source_lang = en
 ```
 
   * Create the `$package.pot` files with the command (if you got errors, maybe `po/POTFILES.in` need to be adapted for MATE renames):
 
-```
-        intltool-update -p
+```bash
+intltool-update -p
 ```
 
   * Push translations on transifex with one of those commands:
 
-```
-    # push a single language
-    tx push -t -l it
-    # push more languages
-    tx push -t -l it,de,es
-    # push all languages, skipping errors
-    tx push -t --skip -f
+```bash
+# push a single language
+tx push -t -l it
+# push more languages
+tx push -t -l it,de,es
+# push all languages, skipping errors
+tx push -t --skip -f
 ```
 
   * Update translations with one of those commands:
 
-```
-    # one language
-    tx pull -l it
-    # all languages
-    tx pull -a --minimum-perc=10
+```bash
+# one language
+tx pull -l it
+# all languages
+tx pull -a --minimum-perc=10
 ```

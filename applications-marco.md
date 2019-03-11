@@ -1,10 +1,10 @@
 # Marco
 
 **Marco** is the MATE window manager, based on
-[Metacity](http://live.gnome.org/Metacity "http://live.gnome.org/Metacity") 2.32.
+[Metacity](http://live.gnome.org/Metacity) 2.32.
 
 
-  * [Report a bug](https://github.com/mate-desktop/marco/issues/ "https://github.com/mate-desktop/marco/issues/")
+  * [Report a bug](https://github.com/mate-desktop/marco/issues/)
 
 ## Tips
 

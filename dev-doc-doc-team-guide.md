@@ -56,20 +56,20 @@ back to [MATE Development](./dev-doc)
 
     * Wiki &/or dedicated sub-domain should 'mirror' the mate-user-guide.
 
-  * Status page for mate-user-guide: [Mate Documentation Team Status Page](./status:doc-team "status:doc-team")
+  * Status page for mate-user-guide: [Mate Documentation Team Status Page](./status-doc-team)
 
 ## Project Outline
 
-Item | Value/Detail | Progress/Activity | Log  
----|---|---|---  
-**A:** |  Defaults | Complete |  see thread below and [doc-team-guide](./dev-doc:doc-team-guide "dev-doc:doc-team-guide")  
-**Section B:** |  Original Source | Complete |  [doc-team-guide](./dev-doc:doc-team-guide "dev-doc:doc-team-guide")  
-**Section C:** |  Organization | In Progress | Log  
-**Section D:** |  Transifex | TBD | [doc-team-guide](./dev-doc:doc-team-guide "dev-doc:doc-team-guide")  
-**Section E:** |  Help Links | In Progress | Log  
-**Section F:** |  Other Uses | Done | Log  
-**Section G:** |  Manpages | In Progress | Log  
-  
+Item | Value/Detail | Progress/Activity | Log
+---|---|---|---
+**A:** |  Defaults | Complete |  see thread below and [doc-team-guide](./dev-doc-doc-team-guide)
+**Section B:** |  Original Source | Complete |  [doc-team-guide](./dev-doc-doc-team-guide)
+**Section C:** |  Organization | In Progress | Log
+**Section D:** |  Transifex | TBD | [doc-team-guide](./dev-doc-doc-team-guide)
+**Section E:** |  Help Links | In Progress | Log
+**Section F:** |  Other Uses | Done | Log
+**Section G:** |  Manpages | In Progress | Log
+
 ### A: Defaults for creating artwork
 
   1. ~~default MATE Artwork - (theme, backgrounds,icons, etc)~~

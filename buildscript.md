@@ -19,7 +19,7 @@ and then run the base-clone (and optionally extra-clone) scripts.
     $ ./extra-clone.sh
 
 Make sure you have all the development packages listed on the
-[Building](./building "building") page. Then save this script into the mate
+[Building](./building) page. Then save this script into the mate
 folder as base-build.sh. and run
 
 ```bash

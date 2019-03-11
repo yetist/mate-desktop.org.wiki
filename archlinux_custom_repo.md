@@ -178,14 +178,13 @@ It is recommended that you use Network Manager for managing networks in MATE.
 
 ## Bluetooth
 
-Bluetooth support for MATE 1.8 is [pending the completion of a new version of
-Blueman](http://mate-desktop.org/blog/2014-03-11-mate-desktop-singing-the-bluez/").
+Bluetooth support for MATE 1.8 is [pending the completion of a new version of Blueman](http://mate-desktop.org/blog/2014-03-11-mate-desktop-singing-the-bluez/).
 Details will be added here shortly. There are some experimental
 Bluetooth utilities for MATE in the AUR:
 
-  * [blueman-bluez5-git](http://aur.archlinux.org/packages/blueman-bluez5-git/ "http://aur.archlinux.org/packages/blueman-bluez5-git/") \- A GTK+ Bluetooth Manager. **MATE will adopt as the official Bluetooth utility in the future but it is under actively development and not everything works right now.**
+  * [blueman-bluez5-git](http://aur.archlinux.org/packages/blueman-bluez5-git/) \- A GTK+ Bluetooth Manager. **MATE will adopt as the official Bluetooth utility in the future but it is under actively development and not everything works right now.**
 
-  * [mate-bluetooth-bluez5-git](http://aur.archlinux.org/packages/mate-bluetooth-bluez5-git/ "http://aur.archlinux.org/packages/mate-bluetooth-bluez5-git/") \- A collection of Bluetooth utilities and modules for MATE. **Now deprecated by the MATE team but this version can pair device and has been successfully used to tether an Android phone via PAN.**
+  * [mate-bluetooth-bluez5-git](http://aur.archlinux.org/packages/mate-bluetooth-bluez5-git/) \- A collection of Bluetooth utilities and modules for MATE. **Now deprecated by the MATE team but this version can pair device and has been successfully used to tether an Android phone via PAN.**
 
 ## PulseAudio and GStreamer
 

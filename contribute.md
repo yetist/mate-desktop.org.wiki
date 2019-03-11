@@ -1,6 +1,6 @@
 # Contribute
 
-MATE Desktop uses [git](http://git-scm.com/ "http://git-scm.com/") as its
+MATE Desktop uses [git](http://git-scm.com/) as its
 version control system, and [GitHub](https://github.com/mate-desktop)
 for repositories hosting. The best place to
 ask for development help is on IRC #mate-dev channel (irc.freenode.net).
@@ -16,8 +16,7 @@ _mate-terminal_ with the package you want to get the code):
 
 ### Fork
 
-To make your fork of a MATE project in GitHub, follow [this
-tutorial](http://help.github.com/fork-a-repo/").
+To make your fork of a MATE project in GitHub, follow [this tutorial](http://help.github.com/fork-a-repo/).
 
 ### Example workflow
 
@@ -28,8 +27,7 @@ separate branch than the `master` or `1.6` branches.
 
 To be clear, this is not meant to be a general guide to `git`. You can get the
 basics of how git works from the
-[progit](http://git-scm.com/book/en/Git-Basics) documentation on the [git
-website](http://git-scm.com/doc).
+[progit](http://git-scm.com/book/en/Git-Basics) documentation on the [git website](http://git-scm.com/doc).
 
   1. Fork the git repository as described in the github documentation mentioned above.
 
@@ -99,6 +97,5 @@ Before you send the patch, please be sure to respect those points:
 
 ### Send a patch
 
-The best way to propose a patch is to send it with a pull request. Read [this
-tutorial](https://help.github.com/articles/using-pull-requests) to learn how to send a
+The best way to propose a patch is to send it with a pull request. Read [this tutorial](https://help.github.com/articles/using-pull-requests) to learn how to send a
 pull request.
