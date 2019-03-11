@@ -22,9 +22,7 @@
 
   5. New stable release made
 
-#### Roadmap
-
-[](./roadmap)
+#### [Roadmap](./roadmap)
 
 MATE defines the goals for the next release on its roadmap. New items should
 never be added to this roadmap without the permission of project leadership.
