@@ -6,8 +6,9 @@ _Note:_ Packages are listed in build order.
 
 ## Core Packages
 
-[mate-common](https://github.com/mate-desktop/mate-common) |  1.16.0 | [log](http://git.mate-desktop.org/mate-common/log/)
+Name|Version|Log
 ---|---|---
+[mate-common](https://github.com/mate-desktop/mate-common) |  1.16.0 | [log](http://git.mate-desktop.org/mate-common/log/)
 [mate-desktop](https://github.com/mate-desktop/mate-desktop) |  1.16.0 | [log](http://git.mate-desktop.org/mate-desktop/log/)
 [mate-user-guide](https://github.com/mate-desktop/mate-user-guide) |  1.16.0 | [log](http://git.mate-desktop.org/mate-user-guide/log/)
 [libmatekbd](https://github.com/mate-desktop/libmatekbd) |  1.16.0 | [log](http://git.mate-desktop.org/libmatekbd/log/)
@@ -32,14 +33,14 @@ _Note:_ Packages are listed in build order.
 
 ## Extra Packages
 
+Name|Version|Log
 [atril](https://github.com/mate-desktop/atril) |  1.16.0 |  [log](http://git.mate-desktop.org/atril/log/)
----|---|---
 [caja-dropbox](https://github.com/mate-desktop/caja-dropbox) |  1.16.0 | [log](http://git.mate-desktop.org/caja-dropbox/log/)
 [caja-extensions](https://github.com/mate-desktop/caja-extensions) |  1.16.0 | [log](http://git.mate-desktop.org/caja-extensions/log/)
 [engrampa](https://github.com/mate-desktop/engrampa) |  1.16.0 |  [log](http://git.mate-desktop.org/engrampa/log/)
 [eom](https://github.com/mate-desktop/eom) |  1.16.0 |  [log](http://git.mate-desktop.org/eom/log/)
 [mate-applets](https://github.com/mate-desktop/mate-applets) |  1.16.0 | [log](http://git.mate-desktop.org/mate-applets/log/)
-[mate-icon-theme-faenza](https://github.com/mate-desktop/mate-icon-theme- faenza) |  1.16.0 | [log](http://git.mate-desktop.org/mate-icon-theme-faenza/log/)
+[mate-icon-theme-faenza](https://github.com/mate-desktop/mate-icon-theme-faenza) |  1.16.0 | [log](http://git.mate-desktop.org/mate-icon-theme-faenza/log/)
 [mate-indicator-applet](https://github.com/mate-desktop/mate-indicator-applet) |  1.16.0 | [log](http://git.mate-desktop.org/mate-indicator-applet/log/)
 [mate-netbook](https://github.com/mate-desktop/mate-netbook) |  1.16.0 | [log](http://git.mate-desktop.org/mate-netbook/log/)
 [mate-sensors-applet](https://github.com/mate-desktop/mate-sensors-applet) |  1.16.0 | [log](http://git.mate-desktop.org/mate-sensors-applet/log/)
