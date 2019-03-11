@@ -1,6 +1,4 @@
-# Home
-
-![Mate](./images/mate.png)
+# Home ![Mate](./images/mate.png)
 
 Welcome to [Mate Desktop Environment](http://www.mate-desktop.org/) wiki!
 
@@ -47,4 +45,3 @@ Welcome to [Mate Desktop Environment](http://www.mate-desktop.org/) wiki!
   * [People](./users), [Google Summer of Code](./gsoc)
 
   * Other: [Code style](./code_style), [Deprecated code](./deprecated_code), [Unused Variables](./unused_variables), [Migrating](./migrating), [GTK themes](./gtk_themes)
-
