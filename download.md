@@ -234,7 +234,7 @@ New with fedora 21
 Older releases (f20) you can dowload via torrent.
 <http://torrents.fedoraproject.org/>
 
-The Fedora MATE maintainer, also maintains <http://wiki.mate-desktop.org/fedora_additional_repository>.
+The Fedora MATE maintainer, also maintains [here](./fedora_additional_repository).
 
 Note: Don't choose fedora workstation, this is nothing more than a gnome
 livecd ;)
