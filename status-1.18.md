@@ -42,7 +42,7 @@ Name|Version|Log
 [eom](https://github.com/mate-desktop/eom) |  1.18.1 |  [log](http://git.mate-desktop.org/eom/log/)
 [mate-applets](https://github.com/mate-desktop/mate-applets) |  1.18.0 | [log](http://git.mate-desktop.org/mate-applets/log/)
 [mate-calc](https://github.com/mate-desktop/mate-calc) |  1.18.0 | [log](http://git.mate-desktop.org/mate-calc/log/)
-[mate-icon-theme-faenza](https://github.com/mate-desktop/mate-icon-theme- faenza) |  1.18.0 | [log](http://git.mate-desktop.org/mate-icon-theme-faenza/log/)
+[mate-icon-theme-faenza](https://github.com/mate-desktop/mate-icon-theme-faenza) |  1.18.0 | [log](http://git.mate-desktop.org/mate-icon-theme-faenza/log/)
 [mate-indicator-applet](https://github.com/mate-desktop/mate-indicator-applet) |  1.18.0 | [log](http://git.mate-desktop.org/mate-indicator-applet/log/)
 [mate-netbook](https://github.com/mate-desktop/mate-netbook) |  1.18.0 | [log](http://git.mate-desktop.org/mate-netbook/log/)
 [mate-sensors-applet](https://github.com/mate-desktop/mate-sensors-applet) |  1.18.1 | [log](http://git.mate-desktop.org/mate-sensors-applet/log/)
