@@ -34,6 +34,7 @@ Name|Version|Log
 ## Extra Packages
 
 Name|Version|Log
+---|---|---
 [atril](https://github.com/mate-desktop/atril) |  1.16.0 |  [log](http://git.mate-desktop.org/atril/log/)
 [caja-dropbox](https://github.com/mate-desktop/caja-dropbox) |  1.16.0 | [log](http://git.mate-desktop.org/caja-dropbox/log/)
 [caja-extensions](https://github.com/mate-desktop/caja-extensions) |  1.16.0 | [log](http://git.mate-desktop.org/caja-extensions/log/)
