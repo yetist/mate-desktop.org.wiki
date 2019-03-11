@@ -6,8 +6,9 @@ _Note:_ Packages are listed in build order.
 
 ## Core Packages
 
-[mate-common](https://github.com/mate-desktop/mate-common) |  1.18.0 | [log](http://git.mate-desktop.org/mate-common/log/)
+Name|Version|Log
 ---|---|---
+[mate-common](https://github.com/mate-desktop/mate-common) |  1.18.0 | [log](http://git.mate-desktop.org/mate-common/log/)
 [mate-desktop](https://github.com/mate-desktop/mate-desktop) |  1.18.0 | [log](http://git.mate-desktop.org/mate-desktop/log/)
 [mate-user-guide](https://github.com/mate-desktop/mate-user-guide) |  1.18.0 | [log](http://git.mate-desktop.org/mate-user-guide/log/)
 [libmatekbd](https://github.com/mate-desktop/libmatekbd) |  1.18.0 | [log](http://git.mate-desktop.org/libmatekbd/log/)
@@ -23,7 +24,7 @@ _Note:_ Packages are listed in build order.
 [mate-panel](https://github.com/mate-desktop/mate-panel) |  1.18.1 | [log](http://git.mate-desktop.org/mate-panel/log/)
 [mate-backgrounds](https://github.com/mate-desktop/mate-backgrounds) |  1.18.0 | [log](http://git.mate-desktop.org/mate-backgrounds/log/)
 [mate-themes](https://github.com/mate-desktop/mate-themes) |  3.22.8 | [log](http://git.mate-desktop.org/mate-themes/log/)
-[mate-notification-daemon](https://github.com/mate-desktop/mate-notification- daemon) |  1.18.0 | [log](http://git.mate-desktop.org/mate-notification-daemon/log/)
+[mate-notification-daemon](https://github.com/mate-desktop/mate-notification-daemon) |  1.18.0 | [log](http://git.mate-desktop.org/mate-notification-daemon/log/)
 [mate-control-center](https://github.com/mate-desktop/mate-control-center) |  1.18.1 | [log](http://git.mate-desktop.org/mate-control-center/log/)
 [mate-screensaver](https://github.com/mate-desktop/mate-screensaver) |  1.18.0 | [log](http://git.mate-desktop.org/mate-screensaver/log/)
 [mate-media](https://github.com/mate-desktop/mate-media) |  1.18.0 | [log](http://git.mate-desktop.org/mate-media/log/)
@@ -32,11 +33,12 @@ _Note:_ Packages are listed in build order.
 
 ## Extra Packages
 
-[atril](https://github.com/mate-desktop/atril) |  1.18.0 |  [log](http://git.mate-desktop.org/atril/log/)
+Name|Version|Log
 ---|---|---
+[atril](https://github.com/mate-desktop/atril) |  1.18.0 |  [log](http://git.mate-desktop.org/atril/log/)
 [caja-dropbox](https://github.com/mate-desktop/caja-dropbox) |  1.18.0 | [log](http://git.mate-desktop.org/caja-dropbox/log/)
 [caja-extensions](https://github.com/mate-desktop/caja-extensions) |  1.18.0 | [log](http://git.mate-desktop.org/caja-extensions/log/)
-[engrampa](https://github.com/mate-desktop/engrampa) |  1.18.1 |  [log](http://git.mate- desktop.org/engrampa/log/)
+[engrampa](https://github.com/mate-desktop/engrampa) |  1.18.1 |  [log](http://git.mate-desktop.org/engrampa/log/)
 [eom](https://github.com/mate-desktop/eom) |  1.18.1 |  [log](http://git.mate-desktop.org/eom/log/)
 [mate-applets](https://github.com/mate-desktop/mate-applets) |  1.18.0 | [log](http://git.mate-desktop.org/mate-applets/log/)
 [mate-calc](https://github.com/mate-desktop/mate-calc) |  1.18.0 | [log](http://git.mate-desktop.org/mate-calc/log/)
