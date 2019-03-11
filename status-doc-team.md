@@ -93,16 +93,14 @@ mate-yelp-icon-big.png |  24×24 |  draft |
 
 * _When a piece of this is ready for release, i.e “rc” Please reserve the “gold”(@#ffe6b9) color in the first table above for the lead dev 's to signify it is ok for “production”_ ![:!:](./images/smileys/icon_exclaim.gif)
 
-review |  this list needs verification that I did not miss any links, still
-have a few more packages to go(extra). 20150128-0204pmCST
+review |  this list needs verification that I did not miss any links, still have a few more packages to go(extra). 20150128-0204pmCST
 ---|---
 
 Src file name:@line# |  Verbiage/original |  Verbiage/new |  Status
 ---|---|---|---
 caja/src/file-manager/fm-properties-window.c:5524: | “help:mate-user-guide/goscaja-51” |  |
 caja/src/file-manager/fm-directory-view.c:1173: | “help:mate-user-guide/caja-select-pattern” |  |
-caja/src/caja-property-browser.c:1643: | “help:mate-user-guide/goscaja-50” |
-|
+caja/src/caja-property-browser.c:1643: | “help:mate-user-guide/goscaja-50” | |
 caja/src/caja-property-browser.c:1652: | “There was an error displaying help:\n%s”) |  |
 caja/src/caja-window-menus.c:583: | “help:mate-user-guide” |  |
 caja/src/caja-window-menus.c:584: | “help:mate-user-guide/goscaja-1” |  |
@@ -194,8 +192,7 @@ mate-utils/mate-dictionary/src/gdict-pref-dialog.c:488: | “help:mate-dictionar
 
   * _When a piece of this is ready for release, i.e “rc” Please reserve the “gold”(@#ffe6b9) color in the first table above for the lead dev 's to signify it is ok for “production”_
 
-mate-desktop / | Version |  user-guide | help entry | Status | Actively
-Working
+mate-desktop / | Version |  user-guide | help entry | Status | Actively Working
 ---|---|---|---|---|---
 [mate-user-guide](https://github.com/mate-desktop/mate-user-guide) |  1.9.0 |  \- |  \- | draft | [MotoHoss](https://github.com/MotoHoss/mate-user-guide)
 [mate-common](https://github.com/mate-desktop/mate-common) | 1.9.1 | \- | none |  | review
@@ -226,8 +223,7 @@ When a piece of this is ready for release, i.e “rc” Please reserve the
 “gold”(@#ffe6b9) color in the table above for the lead dev's to signify it is
 ok for “production”
 
-mate-desktop / | Version |  user-guide | help entry | Status | Actively
-Working
+mate-desktop / | Version |  user-guide | help entry | Status | Actively Working
 ---|---|---|---|---|---
 [atril](https://github.com/mate-desktop/atril) |  1.9.2 |  |  |  |
 [caja-dropbox](https://github.com/mate-desktop/caja-dropbox) |  |  |  |  |  no “help:*” references
